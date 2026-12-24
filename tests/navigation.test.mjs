@@ -96,7 +96,7 @@ check("支持率・政策: 見出し改名と一文の仮定明記",
   support.includes("<h2>支持率・政策</h2>") &&
   support.includes("初期値は仮定です。自由に変更できます") &&
   support.includes("思想座標（暫定評価）") &&
-  support.includes("5軸"));
+  support.includes("4軸"));
 const supportParas = [...support.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)]
   .map((m) => m[1].replace(/<[^>]+>/g, "").replace(/\s+/g, "").trim())
   .filter(Boolean);
@@ -107,11 +107,11 @@ check("支持率・政策: スライダー構造（支持率・固定票・思�
   ["sliders", "fixed-vote-sliders", "ideology-sliders", "transfer-example",
    "reset-support"].every((id) => support.includes(`id="${id}"`)));
 
-// 7. 設定保存: version 10・5軸目と票の配分を含み、旧形式は移行する
-check("設定保存: version 10で思想座標5軸と票の配分を保存し、旧形式は正規化で移行する",
-  app.includes("version: 10") &&
+// 7. 設定保存: version 11・思想座標4軸と票の配分を含み、旧形式は移行する
+check("設定保存: version 11で思想座標4軸と票の配分を保存し、旧形式は正規化で移行する",
+  app.includes("version: 11") &&
   app.includes("ideologyCoords: state.ideologyCoords") &&
-  app.includes("engine.normalizeIdeologyCoords(c.ideologyCoords)") &&
+  app.includes("engine.normalizeIdeologyCoords(c.ideologyCoords, c.version)") &&
   app.includes("voteDistributions: state.voteDistributions") &&
   app.includes("engine.normalizeVoteDistributionSettings(c)") &&
   !app.includes("voteTransfers: state.voteTransfers"));

@@ -20,9 +20,9 @@
  * 候補者調整での票の配分（イデオロギー別自動配分）:
  *   小選挙区候補者が不出馬になると、その予測得票率は同じ選挙区の残りの
  *   候補者全員へ、思想座標の近さに応じた配分率で自動配分される。
- *   各残存候補への重みは従来の移転率式で求める。思想座標（5軸、各-5〜+5。
+ *   各残存候補への重みは従来の移転率式で求める。思想座標（4軸、各-5〜+5。
  *   公約に基づく暫定評価で、支持率・政策画面で変更可能）の距離から
- *     重み = 5 + 70 × exp(-(距離÷5)²)（%）、距離は5軸差のRMS。
+ *     重み = 5 + 70 × exp(-(距離÷5)²)（%）、距離は4軸差のRMS。
  *   連立相手・推薦関係なら+15（上限85）、同政党内は90、
  *   無所属・諸派が関わる場合は一律30。
  *   自動配分は合計80%を上限とし、最低20%は棄権・白票として消す。
@@ -54,15 +54,15 @@
   // 政党カラーは指定色に統一（背景が政党カラーの要素の文字色は全政党 #fff）
   var DISPLAY_GROUPS = [
     { id: "ldp", name: "自民党", color: "#BD2C40", text: "#fff" },
-    { id: "chudo", name: "中道改革連合", color: "#1E50A2", text: "#fff" },
+    { id: "chudo", name: "中道改革連合", color: "#016FB5", text: "#fff" },
     { id: "ishin", name: "日本維新の会", color: "#8BC34A", text: "#fff" },
-    { id: "kokumin", name: "国民民主党", color: "#E8A812", text: "#fff" },
-    { id: "sansei", name: "参政党", color: "#E67E22", text: "#fff" },
-    { id: "mirai", name: "チームみらい", color: "#0097A7", text: "#fff" },
+    { id: "kokumin", name: "国民民主党", color: "#ECB73F", text: "#fff" },
+    { id: "sansei", name: "参政党", color: "#C68031", text: "#fff" },
+    { id: "mirai", name: "チームみらい", color: "#66FFCC", text: "#fff" },
     { id: "jcp", name: "共産党", color: "#7957DA", text: "#fff" },
-    { id: "reiwa", name: "れいわ新選組", color: "#E5007F", text: "#fff" },
-    { id: "genzei", name: "減税日本・ゆうこく連合", color: "#6A4C93", text: "#fff" },
-    { id: "hoshu", name: "日本保守党", color: "#002B5C", text: "#fff" },
+    { id: "reiwa", name: "れいわ新選組", color: "#CA307A", text: "#fff" },
+    { id: "genzei", name: "減税日本・ゆうこく連合", color: "#333E82", text: "#fff" },
+    { id: "hoshu", name: "日本保守党", color: "#367CD1", text: "#fff" },
     { id: "sdp", name: "社民党", color: "#4FC3F7", text: "#fff" },
     { id: "shoha", name: "諸派", color: "#757575", text: "#fff" },
     { id: "ind", name: "無所属", color: "#BDBDBD", text: "#fff" }
@@ -133,28 +133,27 @@
   };
 
   // ---- 思想座標（公約に基づく暫定評価。支持率・政策画面で政党ごとに変更可能）----
-  // 5軸とも -5〜+5。無所属・諸派は座標を持たない（移転率は一律30%）。
+  // 4軸とも -5〜+5。無所属・諸派は座標を持たない（移転率は一律30%）。
   var IDEOLOGY_AXES = [
     { id: "economy", name: "経済", negative: "市場重視", positive: "再分配" },
-    { id: "state", name: "市場介入", negative: "民間主導", positive: "国家主導" },
     { id: "constitution", name: "安全保障", negative: "護憲", positive: "改憲" },
     { id: "society", name: "価値観", negative: "保守", positive: "リベラル" },
     { id: "energy", name: "エネルギー", negative: "原発推進", positive: "脱原発" }
   ];
-  // 表示区分 -> [経済, 市場介入, 安全保障, 価値観, エネルギー]
+  // 表示区分 -> [経済, 安全保障, 価値観, エネルギー]
   // エネルギー軸（-5=原発推進、+5=脱原発）の初期値も暫定評価。
   var DEFAULT_IDEOLOGY_COORDS = {
-    ldp: [0, 3, 5, -3, -4],
-    chudo: [2, 1, -2, 3, 0],
-    ishin: [-2, -4, 4, -2, -3],
-    kokumin: [1, -1, 1, 0, -3],
-    sansei: [0, 3, 4, -5, -2],
-    mirai: [-2, -2, 0, 4, 2],
-    jcp: [5, 4, -5, 4, 5],
-    reiwa: [5, 4, -5, 5, 5],
-    genzei: [-2, -3, 4, -4, -3],
-    hoshu: [-2, -1, 5, -5, -5],
-    sdp: [4, 3, -5, 5, 5]
+    ldp: [0, 5, -3, -4],
+    chudo: [2, -2, 3, 0],
+    ishin: [-2, 4, -2, -3],
+    kokumin: [1, 1, 0, -3],
+    sansei: [0, 4, -5, -2],
+    mirai: [-2, 0, 4, 2],
+    jcp: [5, -5, 4, 5],
+    reiwa: [5, -5, 5, 5],
+    genzei: [-2, 4, -4, -3],
+    hoshu: [-2, 5, -5, -5],
+    sdp: [4, -5, 5, 5]
   };
 
   // 連立相手のデフォルト（史実の自民＋維新）。UIからは解散前内閣に閣僚を
@@ -318,14 +317,23 @@
       independentFixedVoteShares: independentFixedVoteShares
     };
   }
-  // 思想座標（5要素の配列）。overrides は表示区分 -> 配列。
-  // 旧設定の4要素配列では、5軸目（エネルギー）に初期値を補う。
-  // 座標のない区分（無所属・諸派）は null。
-  function ideologyCoords(party, overrides) {
+  // 思想座標（4要素の配列）。overrides は表示区分 -> 配列。
+  // 旧設定の5要素配列は、2番目の要素を除いて読み込む。
+  // version 10以前の4要素配列は旧順序のため、2番目の要素を除き、
+  // エネルギー軸に初期値を補う。座標のない区分（無所属・諸派）は null。
+  function ideologyCoords(party, overrides, version) {
     var g = groupOf(party);
-    var src = overrides && Array.isArray(overrides[g]) ? overrides[g]
-      : DEFAULT_IDEOLOGY_COORDS[g];
+    var raw = overrides && Array.isArray(overrides[g]) ? overrides[g] : null;
+    var src = raw || DEFAULT_IDEOLOGY_COORDS[g];
     if (!src) return null;
+    if (raw && raw.length >= 5) {
+      src = [raw[0], raw[2], raw[3], raw[4]];
+    } else if (raw && raw.length === 4 &&
+        typeof version === "number" && version <= 10) {
+      var energyDefault = DEFAULT_IDEOLOGY_COORDS[g]
+        ? DEFAULT_IDEOLOGY_COORDS[g][3] : 0;
+      src = [raw[0], raw[2], raw[3], energyDefault];
+    }
     var out = [];
     for (var i = 0; i < IDEOLOGY_AXES.length; i++) {
       var dflt = DEFAULT_IDEOLOGY_COORDS[g] ? DEFAULT_IDEOLOGY_COORDS[g][i] : 0;
@@ -334,15 +342,15 @@
     return out;
   }
   // 設定保存・読み込み用に全政党分の思想座標を正規化する。
-  // 旧設定（4軸）ではエネルギー軸に初期値を補い、不正値は初期値・範囲内に落とす。
-  function normalizeIdeologyCoords(overrides) {
+  // 旧設定の5要素配列は2番目の要素を除き、不正値は初期値・範囲内に落とす。
+  function normalizeIdeologyCoords(overrides, version) {
     var out = {};
     Object.keys(DEFAULT_IDEOLOGY_COORDS).forEach(function (g) {
-      out[g] = ideologyCoords(g, overrides);
+      out[g] = ideologyCoords(g, overrides, version);
     });
     return out;
   }
-  // 思想座標の距離（5軸差のRMS）。どちらかに座標がなければ null。
+  // 思想座標の距離（4軸差のRMS）。どちらかに座標がなければ null。
   function ideologyDistance(fromParty, toParty, overrides) {
     var a = ideologyCoords(fromParty, overrides);
     var b = ideologyCoords(toParty, overrides);
@@ -1232,7 +1240,7 @@
    *   independentFixedVoteShares: {candidateId: 固定票割合%}
    *                                        // 無所属の小選挙区候補の候補者別上書き。
    *                                        // 省略時は新・前・元による初期値
-   *   ideologyCoords: {groupId: [5軸座標]} // 省略時は初期値（暫定評価）
+   *   ideologyCoords: {groupId: [4軸座標]} // 省略時は初期値（暫定評価）
    *   voteDistributions: {candidateId: {manual: true,
    *                        shares: {配分先candidateId: 配分率%}}}
    *                                        // 不出馬候補の票の手動配分（候補者単位）。

@@ -187,8 +187,8 @@ check("旧形式の組閣行を正規化できる（由来不明は根拠表示�
   normalized[0].member === "高市早苗" && normalized[0].source === "" &&
   normalized[1].source === "" && normalized[1].reason === "" &&
   normalized[2].member === "");
-check("設定保存は version 10 で組閣の根拠を含み、旧設定を正規化して読む",
-  app.includes("version: 10") &&
+check("設定保存は version 11 で組閣の根拠を含み、旧設定を正規化して読む",
+  app.includes("version: 11") &&
   app.includes("formationCabinet: state.formationCabinet") &&
   app.includes("engine.normalizeFormationCabinet(maybeExpand(formation))"));
 check("画面に自動提案の明記と再適用・空欄化ボタンがある",
