@@ -88,25 +88,14 @@ check("首班指名・決選投票のpoolは衆院当選議員＋参院議員全
   app.includes('chudo: "小川淳也"') && app.includes('nomineeMembers'));
 
 // 参議院集計（cabinet.test.mjs と同じ区分）
-const senateTally = {};
-for (const g of engine.DISPLAY_GROUPS) senateTally[g.id] = 0;
-const MEMBER_GROUP = { "自由民主党": "ldp", "中道改革連合": "chudo",
-  "立憲民主党": "chudo", "公明党": "chudo", "日本維新の会": "ishin",
-  "国民民主党": "kokumin", "参政党": "sansei", "チームみらい": "mirai",
-  "日本共産党": "jcp", "れいわ新選組": "reiwa",
-  "減税日本・ゆうこく連合": "genzei", "日本保守党": "hoshu",
-  "社会民主党": "sdp", "沖縄社会大衆党": "sdp",
-  "幸福実現党": "shoha", "無所属": "ind" };
-for (const m of data.senateMembers) {
-  const gid = MEMBER_GROUP[m.party];
-  if (gid) senateTally[gid]++;
-}
+// 参院集計は衆院立候補中の参院議員（青山繁晴）の参院側レコードを除く
+const senateTally = engine.senateTally(data.senateMembers, {});
 
 // デフォルト投票先: 維新は高市早苗、他は自党候補 → 高市早苗351票
 const defaultVotes = { ldp: "高市早苗", chudo: "小川淳也",
   ishin: engine.PM_COALITION_DEFAULTS.ishin, kokumin: "玉木雄一郎",
   sansei: "神谷宗幣", mirai: "安野貴博", jcp: "田村智子",
-  reiwa: "奥田芙美代", genzei: "河村たかし", hoshu: "百田尚樹",
+  reiwa: "奥田ふみよ", genzei: "河村たかし", hoshu: "百田尚樹",
   sdp: "福島みずほ", ind: "世耕弘成" };
 const pmDefault = engine.pmElection(houseTally, senateTally, defaultVotes, {});
 check("デフォルト: 維新は高市早苗を指名し351票・組閣母体は自民＋維新",
@@ -170,6 +159,47 @@ check("設定保存・読み込みで投票先を保持（pmVotes/pmRunoffVotes�
 // 当選議員である限り、保存済みの投票先はデフォルトで上書きされない
 check("指名対象（衆院当選議員・参院議員）への投票先はデフォルトで上書きされない",
   app.includes("if (!state.pmVotes[g.id] || !nomineeNames[state.pmVotes[g.id]])"));
+
+// PM_LEADERS の全エントリが指名対象プール（無変更時の衆院当選議員＋
+// 参院議員）で自党区分として解決できるか。氏名表記のずれがあると
+// デフォルト投票先が黙って代替候補に落ちるため、ここで検出する。
+// 例外なし（れいわは参院データ表記の奥田ふみよで解決する）。
+{
+  const pmLeaders = Object.fromEntries(
+    [...app.match(/var PM_LEADERS = \{[^}]+\};/)[0]
+      .matchAll(/(\w+):\s*"([^"]+)"/g)].map((m) => [m[1], m[2]]));
+  const memberPartyGroup = Object.fromEntries(
+    [...app.match(/var MEMBER_PARTY_GROUP = \{[^}]+\};/)[0]
+      .matchAll(/"([^"]+)":\s*"([^"]+)"/g)].map((m) => [m[1], m[2]]));
+  const nomineePool = [];
+  const nomineeSeen = new Set();
+  for (const dr of result.districtResults) {
+    if (dr.winner && !nomineeSeen.has(dr.winner.id)) {
+      nomineeSeen.add(dr.winner.id);
+      nomineePool.push({ name: dr.winner.name,
+        group: engine.PARTY_TO_GROUP[dr.winner.party] || "shoha" });
+    }
+  }
+  for (const [id, w] of Object.entries(result.prWinners)) {
+    if (!nomineeSeen.has(id)) {
+      nomineeSeen.add(id);
+      nomineePool.push({ name: w.entry.name,
+        group: engine.PARTY_TO_GROUP[w.party] || "shoha" });
+    }
+  }
+  for (const m of engine.activeSenateMembers(data.senateMembers, {})) {
+    nomineePool.push({ name: m.name,
+      group: memberPartyGroup[m.party] || "ind" });
+  }
+  const unresolvedLeaders = Object.entries(pmLeaders)
+    .filter(([g, name]) => !nomineePool.some(
+      (m) => m.name === name && m.group === g))
+    .map(([g, name]) => `${g}:${name}`);
+  check("PM_LEADERSが指名対象プールで自党区分として解決できる（既知の落選例外を除く）",
+    JSON.stringify(unresolvedLeaders) ===
+      JSON.stringify([]),
+    `(未解決=${unresolvedLeaders.join(",") || "なし"})`);
+}
 
 console.log(ok ? "\n首班指名ピッカー検証: 全項目OK" : "\n首班指名ピッカー検証: NGあり");
 process.exit(ok ? 0 : 1);

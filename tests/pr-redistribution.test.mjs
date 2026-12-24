@@ -135,7 +135,7 @@ check("開票速報: 最終集計が総465議席", finalTally.seats === 465);
 const houseTally = {};
 for (const g of engine.DISPLAY_GROUPS) houseTally[g.id] = boosted.tally[g.id].total;
 const pm = engine.pmElection(houseTally,
-  { ldp: 101, chudo: 60, ishin: 19, kokumin: 25, sansei: 15, mirai: 1, jcp: 7, reiwa: 5, hoshu: 2, sdp: 2, ind: 10 },
+  { ldp: 100, chudo: 60, ishin: 19, kokumin: 25, sansei: 15, mirai: 1, jcp: 7, reiwa: 5, hoshu: 2, sdp: 2, ind: 10 },
   { chudo: "野田佳彦", ldp: "高市早苗" }, {});
 const pmTotal = Object.values(pm.house.breakdown1).reduce((a, b) => a + b.total, 0);
 check(`首班指名: 衆議院票数合計465 (実際 ${pmTotal})`, pmTotal === 465);

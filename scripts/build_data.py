@@ -65,6 +65,8 @@ def main():
              "note": m.get("note")}
             for m in house
         ],
+        # ageAtElection は全員「参院選時点の年齢」に統一済み
+        # （2026年時点への換算は画面側で ageAtElection + (2026 - electionYear)）。
         "senateProfiles": {
             sid: {k: pr.get(k) for k in (
                 "name", "reading", "ageAtElection", "electionYear",
@@ -73,13 +75,23 @@ def main():
                 "birthplace", "localExperience", "policy", "source", "note")}
             for sid, pr in senate_profiles.items()
         },
+        # 参院から衆院へ転じた議員の対応表（参院ID -> 衆院候補者ID）。
+        # 2026年は青山繁晴（senate-004 -> hyogo-8-1）のみ。首班指名・
+        # 組閣のプールと参院集計では、衆院に立候補している間は参院側
+        # レコードを除くために使う（候補者調整で不出馬にすると戻る）。
+        "senateCandidateLinks": {
+            m["id"]: m["candidateId2026"]
+            for m in senate if m.get("candidateId2026")
+        },
         "senateMembers": [
             {"id": m.get("id"), "name": m["name"], "party": m["party"],
              "partyCode": m.get("partyCode"), "group": m.get("group"),
              "constituency": m.get("constituency"),
              "prefecture": m.get("prefecture"),
              "constituencyType": m.get("constituencyType"),
-             "termEndYear": m.get("termEndYear"), "note": m.get("note")}
+             "termEndYear": m.get("termEndYear"),
+             "candidateId2026": m.get("candidateId2026"),
+             "note": m.get("note")}
             for m in senate
         ],
     }

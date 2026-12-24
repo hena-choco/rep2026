@@ -36,7 +36,7 @@ function buildPool(result, nominatingParties) {
     if (!dr.winner || elected.has(dr.winner.id)) continue;
     const prof = data.profiles[dr.winner.id];
     elected.set(dr.winner.id, {
-      name: dr.winner.name, house: "衆",
+      name: dr.winner.name, house: "衆", candidateId: dr.winner.id,
       group: engine.PARTY_TO_GROUP[dr.winner.party] || "shoha",
       tags: engine.traitTags(prof),
       wins: prof && typeof prof.houseWins === "number" ? prof.houseWins : null
@@ -46,19 +46,21 @@ function buildPool(result, nominatingParties) {
     if (elected.has(id)) continue;
     const prof = data.profiles[id];
     elected.set(id, {
-      name: w.entry.name, house: "衆",
+      name: w.entry.name, house: "衆", candidateId: id,
       group: engine.PARTY_TO_GROUP[w.party] || "shoha",
       tags: engine.traitTags(prof),
       wins: prof && typeof prof.houseWins === "number" ? prof.houseWins : null
     });
   }
   const pool = [...elected.values()].filter((m) => eligible.has(m.group));
-  for (const m of data.senateMembers) {
+  // 参院側は衆院立候補中の参院議員（青山繁晴）のレコードを除く
+  for (const m of engine.activeSenateMembers(data.senateMembers, {})) {
     const group = MEMBER_PARTY_GROUP[m.party] || "ind";
     if (!eligible.has(group)) continue;
     const prof = data.senateProfiles[m.id];
     pool.push({
-      name: m.name, house: "参", group,
+      name: m.name, house: "参", group, senateId: m.id,
+      candidateId2026: m.candidateId2026,
       tags: engine.traitTags(prof),
       wins: prof && typeof prof.senateWins === "number" ? prof.senateWins : null
     });
@@ -79,7 +81,8 @@ const rows = engine.suggestFormationCabinet({
   winner: "高市早苗",
   preCabinet: engine.HISTORICAL_CABINET,
   pool,
-  nominatingParties: ["ldp", "ishin"]
+  nominatingParties: ["ldp", "ishin"],
+  senateCandidateLinks: data.senateCandidateLinks
 });
 const byPost = Object.fromEntries(rows.map((r) => [r.post, r]));
 const counts = {};
@@ -189,7 +192,9 @@ check("旧形式の組閣行を正規化できる（由来不明は根拠表示�
   normalized[2].member === "");
 check("設定保存は version 11 で組閣の根拠を含み、旧設定を正規化して読む",
   app.includes("version: 11") &&
+  // 組閣配置の保存形式は氏名のみ（画面内IDは保存しない）
   app.includes("formationCabinet: state.formationCabinet") &&
+  app.includes("return { post: row.post, member: row.member,") &&
   app.includes("engine.normalizeFormationCabinet(maybeExpand(formation))"));
 check("画面に自動提案の明記と再適用・空欄化ボタンがある",
   app.includes("初期配置は自動提案です") &&

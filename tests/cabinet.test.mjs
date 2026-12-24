@@ -157,22 +157,11 @@ check("支持率を動かすと議席が変わる",
 // 首班指名: 史実議席で各党が自党候補へ投票すると高市早苗が過半数で勝つ
 const houseTally = Object.fromEntries(
   Object.entries(base.tally).map(([g, t]) => [g, t.total]));
-const senateTally = {};
-for (const g of engine.DISPLAY_GROUPS) senateTally[g.id] = 0;
-const MEMBER_GROUP = { "自由民主党": "ldp", "中道改革連合": "chudo",
-  "立憲民主党": "chudo", "公明党": "chudo", "日本維新の会": "ishin",
-  "国民民主党": "kokumin", "参政党": "sansei", "チームみらい": "mirai",
-  "日本共産党": "jcp", "れいわ新選組": "reiwa",
-  "減税日本・ゆうこく連合": "genzei", "日本保守党": "hoshu",
-  "社会民主党": "sdp", "沖縄社会大衆党": "sdp",
-  "幸福実現党": "shoha", "無所属": "ind" };
-for (const m of data.senateMembers) {
-  const gid = MEMBER_GROUP[m.party];
-  if (gid) senateTally[gid]++;
-}
+// 参院集計は衆院立候補中の参院議員（青山繁晴）の参院側レコードを除く
+const senateTally = engine.senateTally(data.senateMembers, {});
 const votes = { ldp: "高市早苗", chudo: "小川淳也", ishin: "藤田文武",
   kokumin: "玉木雄一郎", sansei: "神谷宗幣", mirai: "安野貴博",
-  jcp: "田村智子", reiwa: "奥田芙美代", genzei: "河村たかし",
+  jcp: "田村智子", reiwa: "奥田ふみよ", genzei: "河村たかし",
   hoshu: "百田尚樹", sdp: "福島みずほ", shoha: "諸派候補", ind: "世耕弘成" };
 const pm = engine.pmElection(houseTally, senateTally, votes, {});
 check("首班指名: 高市早苗が衆議院で過半数（315票）",
@@ -204,12 +193,12 @@ check("連立指名: 高市早苗351票・組閣母体は自民＋維新",
   JSON.stringify(pmCoalition.nominatingParties));
 
 // 参院党派別人数（2026年1月時点・政党別）と参政・みらいの首班指名集計
-check("参院党派別人数が出典と一致（自民101・中道区分60・維新19・国民25・参政15・みらい1ほか計247）",
-  senateTally.ldp === 101 && senateTally.chudo === 60 && senateTally.ishin === 19 &&
+check("参院党派別人数（青山繁晴の参院側を除き自民100・中道区分60・維新19・国民25・参政15・みらい1ほか計246）",
+  senateTally.ldp === 100 && senateTally.chudo === 60 && senateTally.ishin === 19 &&
   senateTally.kokumin === 25 && senateTally.sansei === 15 && senateTally.mirai === 1 &&
   senateTally.jcp === 7 && senateTally.reiwa === 5 && senateTally.hoshu === 2 &&
   senateTally.sdp === 2 && senateTally.ind === 10 &&
-  Object.values(senateTally).reduce((a, b) => a + b, 0) === 247,
+  Object.values(senateTally).reduce((a, b) => a + b, 0) === 246,
   JSON.stringify(senateTally));
 check("参政・みらいは衆参とも党首（参院議員）を指名して集計される",
   pmCoalition.house.round1["神谷宗幣"] === 15 &&
@@ -219,8 +208,9 @@ check("参政・みらいは衆参とも党首（参院議員）を指名して�
   pmCoalition.senate.round1["百田尚樹"] === 2 &&
   pmCoalition.senate.round1["福島みずほ"] === 2,
   JSON.stringify({ house: pmCoalition.house.round1, senate: pmCoalition.senate.round1 }));
-check("参院は過半数124票に届かず決選投票（高市120→決選で勝者）",
-  pmCoalition.senate.round1["高市早苗"] === 120 &&
+check("参院は過半数124票に届かず決選投票（高市119→決選で勝者。母数246・過半数124）",
+  pmCoalition.senate.round1["高市早苗"] === 119 &&
+  pmCoalition.senate.total === 246 && pmCoalition.senate.majority === 124 &&
   pmCoalition.senate.decisiveRound === 2 &&
   pmCoalition.senate.winner === "高市早苗" &&
   pmCoalition.winner === "高市早苗",
@@ -245,7 +235,11 @@ const profileByName = {};
 for (const m of data.houseMembers) {
   profileByName[m.name] = m.candidateId2026 ? data.profiles[m.candidateId2026] : null;
 }
-for (const m of data.senateMembers) profileByName[m.name] = data.senateProfiles[m.id];
+// 同名の別人（鬼木誠は自民衆院と立憲参院）がいるため、参院プロフィールで
+// 衆院側を上書きしない
+for (const m of data.senateMembers) {
+  if (!(m.name in profileByName)) profileByName[m.name] = data.senateProfiles[m.id];
+}
 const tagsOf = (name) => engine.traitTags(profileByName[name]);
 check("特性タグ代表例: 高市早苗（首相・閣僚・党役員）",
   ["首相経験", "閣僚経験", "党役員経験"].every((t) => tagsOf("高市早苗").includes(t)),
@@ -328,9 +322,11 @@ check("構成サマリー: 史実内閣は64ポスト・19人（衆16・参3）"
   histSummary.houseMembers === 16 && histSummary.senateMembers === 3,
   JSON.stringify(histSummary));
 // 牧野たかおの年齢も判明し、平均年齢の分母は19人全員
-check("構成サマリー: 史実内閣の平均年齢60.0歳（19人判明）",
+// 参院年齢を参院選時点に統一したため、片山さつき66歳・小野田紀美42歳
+// （2026年時点換算）となり、平均は1132/19=59.578...歳
+check("構成サマリー: 史実内閣の平均年齢59.6歳（19人判明）",
   histSummary.ageKnown === 19 &&
-  Math.abs(histSummary.averageAge - 60) < 1e-9,
+  Math.abs(histSummary.averageAge - 1132 / 19) < 1e-9,
   `(平均=${histSummary.averageAge})`);
 // 史実内閣の閣僚は全員が閣僚経験者として判定される
 check("構成サマリー: 閣僚経験者19人・初入閣0人（19人中）",
@@ -351,6 +347,44 @@ check("構成サマリー: 兼任1人・判定不能者は分母から除外",
   mixedSummary.ministerExperienced === 1 && mixedSummary.firstTimeCabinet === 0 &&
   Math.abs(mixedSummary.averageAge - 64) < 1e-9,
   JSON.stringify(mixedSummary));
+
+// 解散前衆院議員の当選回数: houseWinsSince1996 は全候補者で未収録のため、
+// houseWins（2026年当選分を含む）から史実当選者のみ1を引いて表示する。
+// app.js の実関数を取り出して検証する。
+{
+  const appJs = readFileSync(new URL("../js/app.js", import.meta.url), "utf8");
+  const extractFunction = (name) => {
+    const start = appJs.indexOf(`function ${name}(`);
+    let depth = 0;
+    for (let i = appJs.indexOf("{", start); i < appJs.length; i++) {
+      if (appJs[i] === "{") depth++;
+      else if (appJs[i] === "}" && --depth === 0) return appJs.slice(start, i + 1);
+    }
+    throw new Error(`function ${name} not closed`);
+  };
+  const winsApi = vm.runInNewContext(
+    "var historicalWinnersCache = null;\n" +
+    extractFunction("historicalWinnerIds") + "\n" +
+    extractFunction("houseMemberInfo") + "\n" +
+    "({ historicalWinnerIds, houseMemberInfo });",
+    { data, engine });
+  const houseInfos = data.houseMembers.map((m) => ({
+    member: m, info: winsApi.houseMemberInfo(m) }));
+  const winsOf = (name) =>
+    houseInfos.find((x) => x.member.name === name).info.wins;
+  check("解散前衆院の当選回数: 453人に表示・不出馬12人は判定不能（—）",
+    houseInfos.filter((x) => x.info.wins !== null).length === 453 &&
+    houseInfos.filter((x) => x.info.wins === null).length === 12 &&
+    houseInfos.filter((x) => x.info.wins === null)
+      .every((x) => !x.member.candidateId2026 && !x.member.ranIn2026),
+    `(表示${houseInfos.filter((x) => x.info.wins !== null).length}人・` +
+    `—${houseInfos.filter((x) => x.info.wins === null).length}人)`);
+  check("解散前衆院の当選回数: 史実当選者は2026年分を除く（逢沢13・赤羽10・落選者はそのまま）",
+    winsOf("逢沢一郎") === 13 && winsOf("赤羽一嘉") === 10 &&
+    winsOf("青柳陽一郎") === 5,
+    `(逢沢一郎=${winsOf("逢沢一郎")}回, 赤羽一嘉=${winsOf("赤羽一嘉")}回, ` +
+    `青柳陽一郎=${winsOf("青柳陽一郎")}回)`);
+}
 
 // 参院プロフィールの充足率（読み・当選回数は247人全員、
 // 略歴は247人全員、学歴は246人（中条きよしのみ表記なし））
@@ -382,11 +416,11 @@ function breakdownPartyTotal(bd) {
   return Object.values(bd || {}).reduce(
     (a, r) => a + Object.values(r.byParty).reduce((x, y) => x + y, 0), 0);
 }
-check("首班指名 breakdown 合計: 衆465・参247",
+check("首班指名 breakdown 合計: 衆465・参246（青山繁晴の参院側を除く）",
   breakdownTotal(pm.house.breakdown1) === 465 &&
   breakdownPartyTotal(pm.house.breakdown1) === 465 &&
-  breakdownTotal(pm.senate.breakdown1) === 247 &&
-  breakdownPartyTotal(pm.senate.breakdown1) === 247,
+  breakdownTotal(pm.senate.breakdown1) === 246 &&
+  breakdownPartyTotal(pm.senate.breakdown1) === 246,
   `(衆=${breakdownTotal(pm.house.breakdown1)}, 参=${breakdownTotal(pm.senate.breakdown1)})`);
 check("首班指名 breakdown: 高市早苗315票は自民党票のみ",
   pm.house.breakdown1["高市早苗"].total === 315 &&

@@ -3,7 +3,7 @@
   "senateId": "senate-001",
   "name": "青木愛",
   "reading": "あおきあい",
-  "ageAtElection": 59,
+  "ageAtElection": 55,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -17,13 +17,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-002": {
   "senateId": "senate-002",
   "name": "青木一彦",
   "reading": "あおきかずひこ",
-  "ageAtElection": 64,
+  "ageAtElection": 60,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -37,7 +37,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-003": {
   "senateId": "senate-003",
@@ -63,7 +63,7 @@
   "senateId": "senate-004",
   "name": "青山繁晴",
   "reading": "あおやましげはる",
-  "ageAtElection": 72,
+  "ageAtElection": 68,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -77,13 +77,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-005": {
   "senateId": "senate-005",
   "name": "秋野公造",
   "reading": "あきのこうぞう",
-  "ageAtElection": 58,
+  "ageAtElection": 54,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -97,7 +97,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-006": {
   "senateId": "senate-006",
@@ -123,7 +123,7 @@
   "senateId": "senate-007",
   "name": "浅田均",
   "reading": "あさだひとし",
-  "ageAtElection": 74,
+  "ageAtElection": 70,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -139,13 +139,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-008": {
   "senateId": "senate-008",
   "name": "朝日健太郎",
   "reading": "あさひけんたろう",
-  "ageAtElection": 49,
+  "ageAtElection": 45,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -159,13 +159,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-009": {
   "senateId": "senate-009",
   "name": "阿達雅志",
   "reading": "あだちまさし",
-  "ageAtElection": 65,
+  "ageAtElection": 61,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -179,13 +179,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-010": {
   "senateId": "senate-010",
   "name": "足立康史",
   "reading": "あだちやすし",
-  "ageAtElection": 60,
+  "ageAtElection": 59,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -199,13 +199,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-011": {
   "senateId": "senate-011",
   "name": "安達悠司",
   "reading": "あだちゆうじ",
-  "ageAtElection": 44,
+  "ageAtElection": 43,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -219,13 +219,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-012": {
   "senateId": "senate-012",
   "name": "有村治子",
   "reading": "ありむらはるこ",
-  "ageAtElection": 55,
+  "ageAtElection": 54,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -239,13 +239,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-013": {
   "senateId": "senate-013",
   "name": "安藤裕",
   "reading": "あんどうひろし",
-  "ageAtElection": 61,
+  "ageAtElection": 60,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -259,13 +259,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-014": {
   "senateId": "senate-014",
   "name": "安野貴博",
   "reading": "あんのたかひろ",
-  "ageAtElection": 35,
+  "ageAtElection": 34,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -279,7 +279,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-015": {
   "senateId": "senate-015",
@@ -305,7 +305,7 @@
   "senateId": "senate-016",
   "name": "石井準一",
   "reading": "いしいじゅんいち",
-  "ageAtElection": 67,
+  "ageAtElection": 66,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -321,13 +321,13 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-017": {
   "senateId": "senate-017",
   "name": "石井浩郎",
   "reading": "いしいひろお",
-  "ageAtElection": 61,
+  "ageAtElection": 57,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -341,13 +341,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-018": {
   "senateId": "senate-018",
   "name": "石井苗子",
   "reading": "いしいみつこ",
-  "ageAtElection": 71,
+  "ageAtElection": 67,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -361,13 +361,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-019": {
   "senateId": "senate-019",
   "name": "石井めぐみ",
   "reading": "いしいめぐみ",
-  "ageAtElection": 47,
+  "ageAtElection": 46,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -383,7 +383,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-020": {
   "senateId": "senate-020",
@@ -409,7 +409,7 @@
   "senateId": "senate-021",
   "name": "石川博崇",
   "reading": "いしかわひろたか",
-  "ageAtElection": 51,
+  "ageAtElection": 47,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -423,13 +423,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-022": {
   "senateId": "senate-022",
   "name": "石田昌宏",
   "reading": "いしだまさひろ",
-  "ageAtElection": 59,
+  "ageAtElection": 58,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -443,13 +443,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-023": {
   "senateId": "senate-023",
   "name": "石橋通宏",
   "reading": "いしばしみちひろ",
-  "ageAtElection": 60,
+  "ageAtElection": 56,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -463,7 +463,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-024": {
   "senateId": "senate-024",
@@ -489,7 +489,7 @@
   "senateId": "senate-025",
   "name": "伊勢崎賢治",
   "reading": "いせざきけんじ",
-  "ageAtElection": 69,
+  "ageAtElection": 68,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -503,13 +503,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-026": {
   "senateId": "senate-026",
   "name": "礒崎哲史",
   "reading": "いそざきてつじ",
-  "ageAtElection": 57,
+  "ageAtElection": 56,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -523,7 +523,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-027": {
   "senateId": "senate-027",
@@ -549,7 +549,7 @@
   "senateId": "senate-028",
   "name": "伊藤孝江",
   "reading": "いとうたかえ",
-  "ageAtElection": 57,
+  "ageAtElection": 53,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -563,13 +563,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-029": {
   "senateId": "senate-029",
   "name": "伊藤孝恵",
   "reading": "いとうたかえ",
-  "ageAtElection": 50,
+  "ageAtElection": 46,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -583,13 +583,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-030": {
   "senateId": "senate-030",
   "name": "伊藤辰夫",
   "reading": "いとうたつお",
-  "ageAtElection": 61,
+  "ageAtElection": 60,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -605,13 +605,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-031": {
   "senateId": "senate-031",
   "name": "井上義行",
   "reading": "いのうえよしゆき",
-  "ageAtElection": 62,
+  "ageAtElection": 58,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -625,13 +625,13 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-032": {
   "senateId": "senate-032",
   "name": "猪口邦子",
   "reading": "いのぐちくにこ",
-  "ageAtElection": 73,
+  "ageAtElection": 69,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -645,7 +645,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-033": {
   "senateId": "senate-033",
@@ -671,7 +671,7 @@
   "senateId": "senate-034",
   "name": "伊波洋一",
   "reading": "いはよういち",
-  "ageAtElection": 73,
+  "ageAtElection": 69,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -688,13 +688,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-035": {
   "senateId": "senate-035",
   "name": "今井絵理子",
   "reading": "いまいえりこ",
-  "ageAtElection": 41,
+  "ageAtElection": 37,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -708,13 +708,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-036": {
   "senateId": "senate-036",
   "name": "岩渕友",
   "reading": "いわぶちとも",
-  "ageAtElection": 48,
+  "ageAtElection": 44,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -728,13 +728,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-037": {
   "senateId": "senate-037",
   "name": "岩本剛人",
   "reading": "いわもとつよひと",
-  "ageAtElection": 61,
+  "ageAtElection": 60,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -750,13 +750,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-038": {
   "senateId": "senate-038",
   "name": "岩本麻奈",
   "reading": "いわもとまな",
-  "ageAtElection": 61,
+  "ageAtElection": 60,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -770,13 +770,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-039": {
   "senateId": "senate-039",
   "name": "いんどう周作",
   "reading": "いんどうしゅうさく",
-  "ageAtElection": 58,
+  "ageAtElection": 57,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -790,7 +790,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-040": {
   "senateId": "senate-040",
@@ -856,7 +856,7 @@
   "senateId": "senate-043",
   "name": "上野通子",
   "reading": "うえのみちこ",
-  "ageAtElection": 67,
+  "ageAtElection": 63,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -872,13 +872,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-044": {
   "senateId": "senate-044",
   "name": "牛田茉友",
   "reading": "うしだまゆ",
-  "ageAtElection": 41,
+  "ageAtElection": 40,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -892,7 +892,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-045": {
   "senateId": "senate-045",
@@ -938,7 +938,7 @@
   "senateId": "senate-047",
   "name": "梅村みずほ",
   "reading": "うめむらみずほ",
-  "ageAtElection": 47,
+  "ageAtElection": 46,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -952,13 +952,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-048": {
   "senateId": "senate-048",
   "name": "江島潔",
   "reading": "えじまきよし",
-  "ageAtElection": 68,
+  "ageAtElection": 64,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -974,7 +974,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-049": {
   "senateId": "senate-049",
@@ -1000,7 +1000,7 @@
   "senateId": "senate-050",
   "name": "大家敏志",
   "reading": "おおいえさとし",
-  "ageAtElection": 57,
+  "ageAtElection": 53,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1016,13 +1016,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-051": {
   "senateId": "senate-051",
   "name": "大島九州男",
   "reading": "おおしまくすお",
-  "ageAtElection": 64,
+  "ageAtElection": 60,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1038,7 +1038,7 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-052": {
   "senateId": "senate-052",
@@ -1084,7 +1084,7 @@
   "senateId": "senate-054",
   "name": "岡田直樹",
   "reading": "おかだなおき",
-  "ageAtElection": 63,
+  "ageAtElection": 59,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1100,13 +1100,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-055": {
   "senateId": "senate-055",
   "name": "小川克巳",
   "reading": "おがわかつみ",
-  "ageAtElection": 73,
+  "ageAtElection": 69,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1120,13 +1120,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-056": {
   "senateId": "senate-056",
   "name": "奥田ふみよ",
   "reading": "おくだふみよ",
-  "ageAtElection": 49,
+  "ageAtElection": 48,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1140,13 +1140,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-057": {
   "senateId": "senate-057",
   "name": "奥村祥大",
   "reading": "おくむらよしひろ",
-  "ageAtElection": 32,
+  "ageAtElection": 31,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1160,13 +1160,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-058": {
   "senateId": "senate-058",
   "name": "小沢雅仁",
   "reading": "おざわまさひと",
-  "ageAtElection": 60,
+  "ageAtElection": 59,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1180,7 +1180,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-059": {
   "senateId": "senate-059",
@@ -1246,7 +1246,7 @@
   "senateId": "senate-062",
   "name": "小野田紀美",
   "reading": "おのだきみ",
-  "ageAtElection": 42,
+  "ageAtElection": 38,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1262,7 +1262,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-063": {
   "senateId": "senate-063",
@@ -1328,7 +1328,7 @@
   "senateId": "senate-066",
   "name": "嘉田由紀子",
   "reading": "かだゆきこ",
-  "ageAtElection": 76,
+  "ageAtElection": 75,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1344,13 +1344,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-067": {
   "senateId": "senate-067",
   "name": "片山さつき",
   "reading": "かたやまさつき",
-  "ageAtElection": 66,
+  "ageAtElection": 62,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1364,13 +1364,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-068": {
   "senateId": "senate-068",
   "name": "片山大介",
   "reading": "かたやまだいすけ",
-  "ageAtElection": 58,
+  "ageAtElection": 54,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1384,13 +1384,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-069": {
   "senateId": "senate-069",
   "name": "勝部賢志",
   "reading": "かつべけんじ",
-  "ageAtElection": 66,
+  "ageAtElection": 65,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1404,7 +1404,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-070": {
   "senateId": "senate-070",
@@ -1450,7 +1450,7 @@
   "senateId": "senate-072",
   "name": "かまやち敏",
   "reading": "かまやちさとし",
-  "ageAtElection": 73,
+  "ageAtElection": 72,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1464,7 +1464,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-073": {
   "senateId": "senate-073",
@@ -1510,7 +1510,7 @@
   "senateId": "senate-075",
   "name": "川合孝典",
   "reading": "かわいたかのり",
-  "ageAtElection": 61,
+  "ageAtElection": 57,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1524,13 +1524,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-076": {
   "senateId": "senate-076",
   "name": "川村雄大",
   "reading": "かわむらゆうだい",
-  "ageAtElection": 42,
+  "ageAtElection": 41,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1544,13 +1544,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-077": {
   "senateId": "senate-077",
   "name": "岸真紀子",
   "reading": "きしまきこ",
-  "ageAtElection": 50,
+  "ageAtElection": 49,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1564,13 +1564,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-078": {
   "senateId": "senate-078",
   "name": "北村経夫",
   "reading": "きたむらつねお",
-  "ageAtElection": 70,
+  "ageAtElection": 69,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1584,13 +1584,13 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-079": {
   "senateId": "senate-079",
   "name": "北村晴男",
   "reading": "きたむらはるお",
-  "ageAtElection": 70,
+  "ageAtElection": 69,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1604,13 +1604,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-080": {
   "senateId": "senate-080",
   "name": "木戸口英司",
   "reading": "きどぐちえいじ",
-  "ageAtElection": 61,
+  "ageAtElection": 57,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1627,13 +1627,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-081": {
   "senateId": "senate-081",
   "name": "木村英子",
   "reading": "きむらえいこ",
-  "ageAtElection": 61,
+  "ageAtElection": 60,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1647,13 +1647,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-082": {
   "senateId": "senate-082",
   "name": "吉良よし子",
   "reading": "きらよしこ",
-  "ageAtElection": 43,
+  "ageAtElection": 42,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1667,7 +1667,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-083": {
   "senateId": "senate-083",
@@ -1733,7 +1733,7 @@
   "senateId": "senate-086",
   "name": "見坂茂範",
   "reading": "けんざかしげのり",
-  "ageAtElection": 58,
+  "ageAtElection": 57,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1747,13 +1747,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-087": {
   "senateId": "senate-087",
   "name": "小池晃",
   "reading": "こいけあきら",
-  "ageAtElection": 66,
+  "ageAtElection": 65,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1767,13 +1767,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-088": {
   "senateId": "senate-088",
   "name": "上月良祐",
   "reading": "こうづきりょうすけ",
-  "ageAtElection": 62,
+  "ageAtElection": 61,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1789,13 +1789,13 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-089": {
   "senateId": "senate-089",
   "name": "郡山りょう",
   "reading": "こおりやまりょう",
-  "ageAtElection": 52,
+  "ageAtElection": 51,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1809,7 +1809,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-090": {
   "senateId": "senate-090",
@@ -1835,7 +1835,7 @@
   "senateId": "senate-091",
   "name": "古賀友一郎",
   "reading": "こがゆういちろう",
-  "ageAtElection": 57,
+  "ageAtElection": 56,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1851,13 +1851,13 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-092": {
   "senateId": "senate-092",
   "name": "古賀之士",
   "reading": "こがゆきひと",
-  "ageAtElection": 66,
+  "ageAtElection": 62,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1871,7 +1871,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-093": {
   "senateId": "senate-093",
@@ -1917,7 +1917,7 @@
   "senateId": "senate-095",
   "name": "後藤翔太",
   "reading": "ごとうしょうた",
-  "ageAtElection": 43,
+  "ageAtElection": 42,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1931,7 +1931,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-096": {
   "senateId": "senate-096",
@@ -1957,7 +1957,7 @@
   "senateId": "senate-097",
   "name": "小西洋之",
   "reading": "こにしひろゆき",
-  "ageAtElection": 53,
+  "ageAtElection": 49,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -1971,7 +1971,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-098": {
   "senateId": "senate-098",
@@ -2077,7 +2077,7 @@
   "senateId": "senate-103",
   "name": "斎藤嘉隆",
   "reading": "さいとうよしたか",
-  "ageAtElection": 62,
+  "ageAtElection": 58,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2091,13 +2091,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-104": {
   "senateId": "senate-104",
   "name": "酒井庸行",
   "reading": "さかいやすゆき",
-  "ageAtElection": 73,
+  "ageAtElection": 72,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2114,7 +2114,7 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-105": {
   "senateId": "senate-105",
@@ -2160,7 +2160,7 @@
   "senateId": "senate-107",
   "name": "佐々木雅文",
   "reading": "ささきまさふみ",
-  "ageAtElection": 45,
+  "ageAtElection": 44,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2174,7 +2174,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-108": {
   "senateId": "senate-108",
@@ -2200,7 +2200,7 @@
   "senateId": "senate-109",
   "name": "佐藤啓",
   "reading": "さとうけい",
-  "ageAtElection": 46,
+  "ageAtElection": 42,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2214,13 +2214,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-110": {
   "senateId": "senate-110",
   "name": "里見隆治",
   "reading": "さとみりゅうじ",
-  "ageAtElection": 57,
+  "ageAtElection": 53,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2234,13 +2234,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-111": {
   "senateId": "senate-111",
   "name": "塩入清香",
   "reading": "しおいりさやか",
-  "ageAtElection": 44,
+  "ageAtElection": 43,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2254,13 +2254,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-112": {
   "senateId": "senate-112",
   "name": "塩村あやか",
   "reading": "しおむらあやか",
-  "ageAtElection": 48,
+  "ageAtElection": 47,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2276,7 +2276,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-113": {
   "senateId": "senate-113",
@@ -2302,7 +2302,7 @@
   "senateId": "senate-114",
   "name": "柴田巧",
   "reading": "しばたたくみ",
-  "ageAtElection": 65,
+  "ageAtElection": 64,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2318,7 +2318,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-115": {
   "senateId": "senate-115",
@@ -2384,7 +2384,7 @@
   "senateId": "senate-118",
   "name": "白川容子",
   "reading": "しらかわようこ",
-  "ageAtElection": 60,
+  "ageAtElection": 59,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2400,13 +2400,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-119": {
   "senateId": "senate-119",
   "name": "進藤金日子",
   "reading": "しんどうかねひこ",
-  "ageAtElection": 62,
+  "ageAtElection": 58,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2420,13 +2420,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-120": {
   "senateId": "senate-120",
   "name": "榛葉賀津也",
   "reading": "しんばかづや",
-  "ageAtElection": 58,
+  "ageAtElection": 57,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2442,13 +2442,13 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-121": {
   "senateId": "senate-121",
   "name": "末松信介",
   "reading": "すえまつのぶすけ",
-  "ageAtElection": 69,
+  "ageAtElection": 65,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2464,13 +2464,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-122": {
   "senateId": "senate-122",
   "name": "杉久武",
   "reading": "すぎひさたけ",
-  "ageAtElection": 49,
+  "ageAtElection": 48,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2484,13 +2484,13 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-123": {
   "senateId": "senate-123",
   "name": "杉尾秀哉",
   "reading": "すぎおひでや",
-  "ageAtElection": 67,
+  "ageAtElection": 63,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2504,7 +2504,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-124": {
   "senateId": "senate-124",
@@ -2530,7 +2530,7 @@
   "senateId": "senate-125",
   "name": "鈴木大地",
   "reading": "すずきだいち",
-  "ageAtElection": 59,
+  "ageAtElection": 58,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2544,13 +2544,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-126": {
   "senateId": "senate-126",
   "name": "鈴木宗男",
   "reading": "すずきむねお",
-  "ageAtElection": 78,
+  "ageAtElection": 77,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2564,13 +2564,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-127": {
   "senateId": "senate-127",
   "name": "石平",
   "reading": "せきへい",
-  "ageAtElection": 64,
+  "ageAtElection": 63,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2584,13 +2584,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-128": {
   "senateId": "senate-128",
   "name": "関口昌一",
   "reading": "せきぐちまさかず",
-  "ageAtElection": 72,
+  "ageAtElection": 68,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2606,7 +2606,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-129": {
   "senateId": "senate-129",
@@ -2632,7 +2632,7 @@
   "senateId": "senate-130",
   "name": "大門実紀史",
   "reading": "だいもんみきし",
-  "ageAtElection": 69,
+  "ageAtElection": 65,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2646,7 +2646,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-131": {
   "senateId": "senate-131",
@@ -2692,7 +2692,7 @@
   "senateId": "senate-133",
   "name": "高橋克法",
   "reading": "たかはしかつのり",
-  "ageAtElection": 67,
+  "ageAtElection": 66,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2709,13 +2709,13 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-134": {
   "senateId": "senate-134",
   "name": "高橋はるみ",
   "reading": "たかはしはるみ",
-  "ageAtElection": 72,
+  "ageAtElection": 71,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2731,7 +2731,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-135": {
   "senateId": "senate-135",
@@ -2777,7 +2777,7 @@
   "senateId": "senate-137",
   "name": "滝波宏文",
   "reading": "たきなみひろふみ",
-  "ageAtElection": 53,
+  "ageAtElection": 52,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2791,13 +2791,13 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-138": {
   "senateId": "senate-138",
   "name": "竹内真二",
   "reading": "たけうちしんじ",
-  "ageAtElection": 61,
+  "ageAtElection": 57,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2811,7 +2811,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-139": {
   "senateId": "senate-139",
@@ -2837,7 +2837,7 @@
   "senateId": "senate-140",
   "name": "竹谷とし子",
   "reading": "たけやとしこ",
-  "ageAtElection": 55,
+  "ageAtElection": 51,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2851,7 +2851,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-141": {
   "senateId": "senate-141",
@@ -2877,7 +2877,7 @@
   "senateId": "senate-142",
   "name": "田名部匡代",
   "reading": "たなぶまさよ",
-  "ageAtElection": 56,
+  "ageAtElection": 52,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2891,13 +2891,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-143": {
   "senateId": "senate-143",
   "name": "谷合正明",
   "reading": "たにあいまさあき",
-  "ageAtElection": 52,
+  "ageAtElection": 48,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2911,13 +2911,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-144": {
   "senateId": "senate-144",
   "name": "田村まみ",
   "reading": "たむらまみ",
-  "ageAtElection": 50,
+  "ageAtElection": 49,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2931,13 +2931,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-145": {
   "senateId": "senate-145",
   "name": "司隆史",
   "reading": "つかさたかし",
-  "ageAtElection": 46,
+  "ageAtElection": 45,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2953,7 +2953,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-146": {
   "senateId": "senate-146",
@@ -2979,7 +2979,7 @@
   "senateId": "senate-147",
   "name": "鶴保庸介",
   "reading": "つるほようすけ",
-  "ageAtElection": 58,
+  "ageAtElection": 54,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -2993,7 +2993,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-148": {
   "senateId": "senate-148",
@@ -3079,7 +3079,7 @@
   "senateId": "senate-152",
   "name": "徳永エリ",
   "reading": "とくながえり",
-  "ageAtElection": 63,
+  "ageAtElection": 59,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3093,7 +3093,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-153": {
   "senateId": "senate-153",
@@ -3179,7 +3179,7 @@
   "senateId": "senate-157",
   "name": "中曽根弘文",
   "reading": "なかそねひろふみ",
-  "ageAtElection": 79,
+  "ageAtElection": 75,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3193,7 +3193,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-158": {
   "senateId": "senate-158",
@@ -3219,7 +3219,7 @@
   "senateId": "senate-159",
   "name": "中西祐介",
   "reading": "なかにしゆうすけ",
-  "ageAtElection": 45,
+  "ageAtElection": 41,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3233,13 +3233,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-160": {
   "senateId": "senate-160",
   "name": "長浜博行",
   "reading": "ながはまひろゆき",
-  "ageAtElection": 66,
+  "ageAtElection": 65,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3253,7 +3253,7 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-161": {
   "senateId": "senate-161",
@@ -3279,7 +3279,7 @@
   "senateId": "senate-162",
   "name": "西田昌司",
   "reading": "にしだしょうじ",
-  "ageAtElection": 66,
+  "ageAtElection": 65,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3295,7 +3295,7 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-163": {
   "senateId": "senate-163",
@@ -3321,7 +3321,7 @@
   "senateId": "senate-164",
   "name": "西田実仁",
   "reading": "にしだまこと",
-  "ageAtElection": 62,
+  "ageAtElection": 58,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3335,13 +3335,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-165": {
   "senateId": "senate-165",
   "name": "仁比聡平",
   "reading": "にひそうへい",
-  "ageAtElection": 61,
+  "ageAtElection": 57,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3355,7 +3355,7 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-166": {
   "senateId": "senate-166",
@@ -3381,7 +3381,7 @@
   "senateId": "senate-167",
   "name": "野上浩太郎",
   "reading": "のがみこうたろう",
-  "ageAtElection": 58,
+  "ageAtElection": 54,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3397,13 +3397,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-168": {
   "senateId": "senate-168",
   "name": "野村哲郎",
   "reading": "のむらてつろう",
-  "ageAtElection": 81,
+  "ageAtElection": 77,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3417,7 +3417,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-169": {
   "senateId": "senate-169",
@@ -3463,7 +3463,7 @@
   "senateId": "senate-171",
   "name": "橋本聖子",
   "reading": "はしもとせいこ",
-  "ageAtElection": 61,
+  "ageAtElection": 60,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3477,13 +3477,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-172": {
   "senateId": "senate-172",
   "name": "長谷川岳",
   "reading": "はせがわがく",
-  "ageAtElection": 54,
+  "ageAtElection": 50,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3497,7 +3497,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-173": {
   "senateId": "senate-173",
@@ -3543,7 +3543,7 @@
   "senateId": "senate-175",
   "name": "馬場成志",
   "reading": "ばばせいし",
-  "ageAtElection": 60,
+  "ageAtElection": 59,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3560,7 +3560,7 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-176": {
   "senateId": "senate-176",
@@ -3586,7 +3586,7 @@
   "senateId": "senate-177",
   "name": "浜野喜史",
   "reading": "はまのよしふみ",
-  "ageAtElection": 65,
+  "ageAtElection": 64,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3600,13 +3600,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-178": {
   "senateId": "senate-178",
   "name": "原田大二郎",
   "reading": "はらだだいじろう",
-  "ageAtElection": 48,
+  "ageAtElection": 47,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3620,7 +3620,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-179": {
   "senateId": "senate-179",
@@ -3646,7 +3646,7 @@
   "senateId": "senate-180",
   "name": "東野秀樹",
   "reading": "ひがしのひでき",
-  "ageAtElection": 54,
+  "ageAtElection": 53,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3660,13 +3660,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-181": {
   "senateId": "senate-181",
   "name": "百田尚樹",
   "reading": "ひゃくたなおき",
-  "ageAtElection": 70,
+  "ageAtElection": 69,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3680,13 +3680,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-182": {
   "senateId": "senate-182",
   "name": "平木大作",
   "reading": "ひらきだいさく",
-  "ageAtElection": 51,
+  "ageAtElection": 50,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3700,13 +3700,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-183": {
   "senateId": "senate-183",
   "name": "平戸航太",
   "reading": "ひらどこうた",
-  "ageAtElection": 39,
+  "ageAtElection": 38,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3720,13 +3720,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-184": {
   "senateId": "senate-184",
   "name": "平山佐知子",
   "reading": "ひらやまさちこ",
-  "ageAtElection": 54,
+  "ageAtElection": 50,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3740,7 +3740,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-185": {
   "senateId": "senate-185",
@@ -3766,7 +3766,7 @@
   "senateId": "senate-186",
   "name": "福岡資麿",
   "reading": "ふくおかたかまろ",
-  "ageAtElection": 52,
+  "ageAtElection": 48,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3780,7 +3780,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-187": {
   "senateId": "senate-187",
@@ -3826,7 +3826,7 @@
   "senateId": "senate-189",
   "name": "福山哲郎",
   "reading": "ふくやまてつろう",
-  "ageAtElection": 63,
+  "ageAtElection": 59,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3840,13 +3840,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-190": {
   "senateId": "senate-190",
   "name": "福山守",
   "reading": "ふくやままもる",
-  "ageAtElection": 73,
+  "ageAtElection": 72,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3862,7 +3862,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-191": {
   "senateId": "senate-191",
@@ -3888,7 +3888,7 @@
   "senateId": "senate-192",
   "name": "藤川政人",
   "reading": "ふじかわまさひと",
-  "ageAtElection": 65,
+  "ageAtElection": 61,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3904,13 +3904,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-193": {
   "senateId": "senate-193",
   "name": "藤木眞也",
   "reading": "ふじきしんや",
-  "ageAtElection": 58,
+  "ageAtElection": 54,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3924,7 +3924,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-194": {
   "senateId": "senate-194",
@@ -3950,7 +3950,7 @@
   "senateId": "senate-195",
   "name": "舟山康江",
   "reading": "ふなやまやすえ",
-  "ageAtElection": 59,
+  "ageAtElection": 55,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3964,13 +3964,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-196": {
   "senateId": "senate-196",
   "name": "古川俊治",
   "reading": "ふるかわとしはる",
-  "ageAtElection": 62,
+  "ageAtElection": 61,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -3984,7 +3984,7 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-197": {
   "senateId": "senate-197",
@@ -4010,7 +4010,7 @@
   "senateId": "senate-198",
   "name": "堀井巌",
   "reading": "ほりいいわお",
-  "ageAtElection": 59,
+  "ageAtElection": 58,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4024,13 +4024,13 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-199": {
   "senateId": "senate-199",
   "name": "本田顕子",
   "reading": "ほんだあきこ",
-  "ageAtElection": 54,
+  "ageAtElection": 53,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4044,13 +4044,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-200": {
   "senateId": "senate-200",
   "name": "舞立昇治",
   "reading": "まいたちしょうじ",
-  "ageAtElection": 50,
+  "ageAtElection": 49,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4064,7 +4064,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-201": {
   "senateId": "senate-201",
@@ -4110,7 +4110,7 @@
   "senateId": "senate-203",
   "name": "松川るい",
   "reading": "まつかわるい",
-  "ageAtElection": 54,
+  "ageAtElection": 50,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4124,13 +4124,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-204": {
   "senateId": "senate-204",
   "name": "松沢成文",
   "reading": "まつざわしげふみ",
-  "ageAtElection": 67,
+  "ageAtElection": 63,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4147,13 +4147,13 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-205": {
   "senateId": "senate-205",
   "name": "松下新平",
   "reading": "まつしたしんぺい",
-  "ageAtElection": 58,
+  "ageAtElection": 54,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4169,13 +4169,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-206": {
   "senateId": "senate-206",
   "name": "松田学",
   "reading": "まつだまなぶ",
-  "ageAtElection": 68,
+  "ageAtElection": 67,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4189,7 +4189,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-207": {
   "senateId": "senate-207",
@@ -4215,7 +4215,7 @@
   "senateId": "senate-208",
   "name": "松村祥史",
   "reading": "まつむらよしふみ",
-  "ageAtElection": 61,
+  "ageAtElection": 57,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4229,13 +4229,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-209": {
   "senateId": "senate-209",
   "name": "松山政司",
   "reading": "まつやままさじ",
-  "ageAtElection": 66,
+  "ageAtElection": 65,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4249,13 +4249,13 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-210": {
   "senateId": "senate-210",
   "name": "三浦信祐",
   "reading": "みうらのぶひろ",
-  "ageAtElection": 50,
+  "ageAtElection": 46,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4269,7 +4269,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-211": {
   "senateId": "senate-211",
@@ -4295,7 +4295,7 @@
   "senateId": "senate-212",
   "name": "水岡俊一",
   "reading": "みずおかしゅんいち",
-  "ageAtElection": 70,
+  "ageAtElection": 69,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4309,7 +4309,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-213": {
   "senateId": "senate-213",
@@ -4335,7 +4335,7 @@
   "senateId": "senate-214",
   "name": "三原じゅん子",
   "reading": "みはらじゅんこ",
-  "ageAtElection": 60,
+  "ageAtElection": 56,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4349,13 +4349,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-215": {
   "senateId": "senate-215",
   "name": "宮崎勝",
   "reading": "みやざきまさる",
-  "ageAtElection": 67,
+  "ageAtElection": 63,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4369,7 +4369,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-216": {
   "senateId": "senate-216",
@@ -4415,7 +4415,7 @@
   "senateId": "senate-218",
   "name": "宮本周司",
   "reading": "みやもとしゅうじ",
-  "ageAtElection": 54,
+  "ageAtElection": 53,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4429,7 +4429,7 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-219": {
   "senateId": "senate-219",
@@ -4495,7 +4495,7 @@
   "senateId": "senate-222",
   "name": "森まさこ",
   "reading": "もりまさこ",
-  "ageAtElection": 60,
+  "ageAtElection": 59,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4509,13 +4509,13 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-223": {
   "senateId": "senate-223",
   "name": "森ゆうこ",
   "reading": "もりゆうこ",
-  "ageAtElection": 70,
+  "ageAtElection": 69,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4531,13 +4531,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-224": {
   "senateId": "senate-224",
   "name": "森本真治",
   "reading": "もりもとしんじ",
-  "ageAtElection": 52,
+  "ageAtElection": 51,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4553,7 +4553,7 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-225": {
   "senateId": "senate-225",
@@ -4579,7 +4579,7 @@
   "senateId": "senate-226",
   "name": "山崎正昭",
   "reading": "やまざきまさあき",
-  "ageAtElection": 84,
+  "ageAtElection": 80,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4595,13 +4595,13 @@
   "policy": null,
   "source": "朝日新聞2022参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-227": {
   "senateId": "senate-227",
   "name": "山下雄平",
   "reading": "やましたゆうへい",
-  "ageAtElection": 45,
+  "ageAtElection": 44,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4615,13 +4615,13 @@
   "policy": null,
   "source": "朝日新聞2013参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-228": {
   "senateId": "senate-228",
   "name": "山添拓",
   "reading": "やまぞえたく",
-  "ageAtElection": 40,
+  "ageAtElection": 36,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4635,13 +4635,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-229": {
   "senateId": "senate-229",
   "name": "山田太郎",
   "reading": "やまだたろう",
-  "ageAtElection": 59,
+  "ageAtElection": 58,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4655,13 +4655,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-230": {
   "senateId": "senate-230",
   "name": "山田宏",
   "reading": "やまだひろし",
-  "ageAtElection": 67,
+  "ageAtElection": 63,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4678,13 +4678,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-231": {
   "senateId": "senate-231",
   "name": "山田吉彦",
   "reading": "やまだよしひこ",
-  "ageAtElection": 63,
+  "ageAtElection": 62,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4698,13 +4698,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-232": {
   "senateId": "senate-232",
   "name": "山谷えり子",
   "reading": "やまたにえりこ",
-  "ageAtElection": 74,
+  "ageAtElection": 70,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4718,13 +4718,13 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-233": {
   "senateId": "senate-233",
   "name": "山中泉",
   "reading": "やまなかせん",
-  "ageAtElection": 67,
+  "ageAtElection": 66,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4738,7 +4738,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-234": {
   "senateId": "senate-234",
@@ -4784,7 +4784,7 @@
   "senateId": "senate-236",
   "name": "山本順三",
   "reading": "やまもとじゅんぞう",
-  "ageAtElection": 70,
+  "ageAtElection": 66,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4800,7 +4800,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-237": {
   "senateId": "senate-237",
@@ -4826,7 +4826,7 @@
   "senateId": "senate-238",
   "name": "横山信一",
   "reading": "よこやましんいち",
-  "ageAtElection": 65,
+  "ageAtElection": 61,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4842,7 +4842,7 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  },
  "senate-239": {
   "senateId": "senate-239",
@@ -4868,7 +4868,7 @@
   "senateId": "senate-240",
   "name": "吉川沙織",
   "reading": "よしかわさおり",
-  "ageAtElection": 49,
+  "ageAtElection": 48,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4882,7 +4882,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-241": {
   "senateId": "senate-241",
@@ -4908,7 +4908,7 @@
   "senateId": "senate-242",
   "name": "ラサール石井",
   "reading": "らさーるいしい",
-  "ageAtElection": 70,
+  "ageAtElection": 69,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4922,13 +4922,13 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-243": {
   "senateId": "senate-243",
   "name": "蓮舫",
   "reading": "れんほう",
-  "ageAtElection": 58,
+  "ageAtElection": 57,
   "electionYear": 2025,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -4942,7 +4942,7 @@
   "policy": null,
   "source": "朝日新聞2025参院選 候補者一覧",
   "sourceUrl": null,
-  "note": "年齢は選挙時年齢から2026年2月時点へ換算した推定値"
+  "note": "年齢・略歴は参院選時点の記載"
  },
  "senate-244": {
   "senateId": "senate-244",
@@ -5008,7 +5008,7 @@
   "senateId": "senate-247",
   "name": "渡辺猛之",
   "reading": "わたなべたけゆき",
-  "ageAtElection": 57,
+  "ageAtElection": 53,
   "electionYear": 2022,
   "partyShortAtElection": null,
   "recommendation": "",
@@ -5024,6 +5024,6 @@
   "policy": null,
   "source": "朝日新聞2016参院選 候補者一覧（2017年版プロフィールから転用）",
   "sourceUrl": null,
-  "note": "略歴・学歴は2017年版時点の記載。年齢は2026年2月時点への換算推定値"
+  "note": "略歴・学歴は2017年版時点の記載。年齢は参院選時点への換算推定値"
  }
 }
