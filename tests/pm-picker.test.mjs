@@ -81,9 +81,11 @@ check("ピッカーフィルタ初期値は全政党・全会派",
   app.includes('document.getElementById("picker-party").value = "";') &&
   app.includes('document.getElementById("picker-caucus").value = "";'));
 // 首班指名・決選投票ともpoolは当選議員全員で、自党に絞っていない
-check("首班指名・決選投票のpoolは当選議員全員（政党で絞らない）",
-  (app.match(/pool: elected,/g) || []).length === 2 &&
-  app.includes('data-pick-pm-vote') && app.includes('data-pick-pm-runoff'));
+check("首班指名・決選投票のpoolは衆院当選議員＋参院議員全員（政党で絞らない）",
+  (app.match(/pool: nominees,/g) || []).length === 2 &&
+  app.includes('data-pick-pm-vote') && app.includes('data-pick-pm-runoff') &&
+  app.includes('sansei: "神谷宗幣"') && app.includes('mirai: "安野貴博"') &&
+  app.includes('chudo: "小川淳也"') && app.includes('nomineeMembers'));
 
 // 参議院集計（cabinet.test.mjs と同じ区分）
 const senateTally = {};
@@ -101,10 +103,11 @@ for (const m of data.senateMembers) {
 }
 
 // デフォルト投票先: 維新は高市早苗、他は自党候補 → 高市早苗351票
-const defaultVotes = { ldp: "高市早苗", chudo: "野田佳彦",
+const defaultVotes = { ldp: "高市早苗", chudo: "小川淳也",
   ishin: engine.PM_COALITION_DEFAULTS.ishin, kokumin: "玉木雄一郎",
   sansei: "神谷宗幣", mirai: "安野貴博", jcp: "田村智子",
-  reiwa: "山本譲司", genzei: "河村たかし", ind: "世耕弘成" };
+  reiwa: "奥田芙美代", genzei: "河村たかし", hoshu: "百田尚樹",
+  sdp: "福島みずほ", ind: "世耕弘成" };
 const pmDefault = engine.pmElection(houseTally, senateTally, defaultVotes, {});
 check("デフォルト: 維新は高市早苗を指名し351票・組閣母体は自民＋維新",
   engine.PM_COALITION_DEFAULTS.ishin === "高市早苗" &&
@@ -123,13 +126,13 @@ check("他党指名: 中道改革連合が高市早苗を指名（351+49=400票�
   pmChudoToTakaichi.house.breakdown1["高市早苗"].byParty.chudo === 49 &&
   ["ldp", "ishin", "chudo"].every((g) => pmChudoToTakaichi.nominatingParties.includes(g)),
   JSON.stringify(pmChudoToTakaichi.house.round1));
-// 他党候補の指名（第1回）: 自民党が野田佳彦を指名できる
+// 他党候補の指名（第1回）: 自民党が小川淳也を指名できる
 const pmLdpToNoda = engine.pmElection(houseTally, senateTally,
-  { ...defaultVotes, ldp: "野田佳彦" }, {});
-check("他党指名: 自民党が野田佳彦を指名（49+315=364票で勝者・母体は自民＋中道）",
-  pmLdpToNoda.winner === "野田佳彦" &&
-  pmLdpToNoda.house.round1["野田佳彦"] === 364 &&
-  pmLdpToNoda.house.breakdown1["野田佳彦"].byParty.ldp === 315 &&
+  { ...defaultVotes, ldp: "小川淳也" }, {});
+check("他党指名: 自民党が小川淳也を指名（49+315=364票で勝者・母体は自民＋中道）",
+  pmLdpToNoda.winner === "小川淳也" &&
+  pmLdpToNoda.house.round1["小川淳也"] === 364 &&
+  pmLdpToNoda.house.breakdown1["小川淳也"].byParty.ldp === 315 &&
   ["ldp", "chudo"].every((g) => pmLdpToNoda.nominatingParties.includes(g)) &&
   !pmLdpToNoda.nominatingParties.includes("ishin"),
   JSON.stringify(pmLdpToNoda.house.round1));
@@ -137,24 +140,24 @@ check("他党指名: 自民党が野田佳彦を指名（49+315=364票で勝者�
 // 決選投票でも他党候補を指名できる（過半数なし→上位2名の決選）
 const runoffTally = { ldp: 200, chudo: 150, ishin: 115 };
 const runoffSenate = { ldp: 82, chudo: 90, ishin: 75 };
-const runoffVotes = { ldp: "高市早苗", chudo: "野田佳彦", ishin: "藤田文武" };
-// 維新が決選で他党の野田佳彦へ投票
+const runoffVotes = { ldp: "高市早苗", chudo: "小川淳也", ishin: "藤田文武" };
+// 維新が決選で他党の小川淳也へ投票
 const pmRunoffIshin = engine.pmElection(runoffTally, runoffSenate,
-  runoffVotes, { ishin: "野田佳彦" });
-check("決選投票の他党指名: 維新が野田佳彦へ投票（150+115=265票で勝者）",
+  runoffVotes, { ishin: "小川淳也" });
+check("決選投票の他党指名: 維新が小川淳也へ投票（150+115=265票で勝者）",
   pmRunoffIshin.house.decisiveRound === 2 &&
-  pmRunoffIshin.winner === "野田佳彦" &&
-  pmRunoffIshin.house.runoff["野田佳彦"] === 265 &&
+  pmRunoffIshin.winner === "小川淳也" &&
+  pmRunoffIshin.house.runoff["小川淳也"] === 265 &&
   ["chudo", "ishin"].every((g) => pmRunoffIshin.nominatingParties.includes(g)),
   JSON.stringify(pmRunoffIshin.house.runoff));
-// 自民党が決選で他党の野田佳彦へ投票（維新は高市早苗へ）
+// 自民党が決選で他党の小川淳也へ投票（維新は高市早苗へ）
 const pmRunoffLdp = engine.pmElection(runoffTally, runoffSenate,
-  runoffVotes, { ldp: "野田佳彦", ishin: "高市早苗" });
-check("決選投票の他党指名: 自民党が野田佳彦へ投票（150+200=350票で勝者）",
+  runoffVotes, { ldp: "小川淳也", ishin: "高市早苗" });
+check("決選投票の他党指名: 自民党が小川淳也へ投票（150+200=350票で勝者）",
   pmRunoffLdp.house.decisiveRound === 2 &&
-  pmRunoffLdp.winner === "野田佳彦" &&
-  pmRunoffLdp.house.runoff["野田佳彦"] === 350 &&
-  pmRunoffLdp.house.runoffBreakdown["野田佳彦"].byParty.ldp === 200 &&
+  pmRunoffLdp.winner === "小川淳也" &&
+  pmRunoffLdp.house.runoff["小川淳也"] === 350 &&
+  pmRunoffLdp.house.runoffBreakdown["小川淳也"].byParty.ldp === 200 &&
   ["chudo", "ldp"].every((g) => pmRunoffLdp.nominatingParties.includes(g)) &&
   !pmRunoffLdp.nominatingParties.includes("ishin"),
   JSON.stringify(pmRunoffLdp.house.runoff));
@@ -165,8 +168,8 @@ check("設定保存・読み込みで投票先を保持（pmVotes/pmRunoffVotes�
   app.includes("state.pmVotes = c.pmVotes || {};") &&
   app.includes("state.pmRunoffVotes = c.pmRunoffVotes || {};"));
 // 当選議員である限り、保存済みの投票先はデフォルトで上書きされない
-check("当選議員への投票先はデフォルトで上書きされない",
-  app.includes("if (!state.pmVotes[g.id] || !electedNames[state.pmVotes[g.id]])"));
+check("指名対象（衆院当選議員・参院議員）への投票先はデフォルトで上書きされない",
+  app.includes("if (!state.pmVotes[g.id] || !nomineeNames[state.pmVotes[g.id]])"));
 
 console.log(ok ? "\n首班指名ピッカー検証: 全項目OK" : "\n首班指名ピッカー検証: NGあり");
 process.exit(ok ? 0 : 1);

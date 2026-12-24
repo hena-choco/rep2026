@@ -1444,7 +1444,7 @@
     renderPrLists(); saveSettings();
   });
 
-  // ---- 議員データ参照（解散前衆院472人・参院242人） ----
+  // ---- 議員データ参照（解散前衆院465人・参院247人） ----
   var memberHouse = document.getElementById("member-house");
   var memberGroupFilter = document.getElementById("member-group-filter");
   var memberPartyFilter = document.getElementById("member-party-filter");
@@ -1828,7 +1828,7 @@
   });
 
   // ---- 内閣編成（解散前）・首班指名・組閣（開票後） ----
-  // 閣僚候補プール: 解散前衆院472人・参院242人
+  // 閣僚候補プール: 解散前衆院465人・参院247人
   var memberPool = []; // {name, house, partyName, caucus, constituency, group,
                        //  age, wins, tags, profileKnown, candidateId?, senateId?}
   data.houseMembers.forEach(function (m) {
@@ -2116,10 +2116,14 @@
   }
 
   // ---- 首班指名 ----
+  // デフォルト投票先の党首。参政党・チームみらい・日本保守党・社民党の
+  // 党首は参議院議員のため、指名対象には参院議員も含める（史実の首班
+  // 指名でも衆参両院で神谷宗幣・安野貴博らが指名された）。
   var PM_LEADERS = {
-    ldp: "高市早苗", chudo: "野田佳彦", ishin: "藤田文武",
-    kokumin: "玉木雄一郎", jcp: "田村智子", reiwa: "大石あきこ",
-    genzei: "河村たかし"
+    ldp: "高市早苗", chudo: "小川淳也", ishin: "藤田文武",
+    kokumin: "玉木雄一郎", sansei: "神谷宗幣", mirai: "安野貴博",
+    jcp: "田村智子", reiwa: "奥田芙美代",
+    genzei: "河村たかし", hoshu: "百田尚樹", sdp: "福島みずほ"
   };
   function electedMembers(result) {
     // [{name, house, partyName, caucus, constituency, group, age, wins,
@@ -2161,14 +2165,23 @@
     });
     return tally;
   }
+  // 首班指名の指名対象: 衆院当選議員＋参議院議員（首相は国会議員から
+  // 指名されるため、参院議員の党首も指名できる）。
+  function nomineeMembers(result) {
+    var list = electedMembers(result);
+    memberPool.forEach(function (m) {
+      if (m.house === "参") list.push(m);
+    });
+    return list;
+  }
   function defaultPmVotes(result) {
-    var elected = electedMembers(result);
+    var nominees = nomineeMembers(result);
     var votes = {};
     GROUPS.forEach(function (g) {
-      var mine = elected.filter(function (m) { return m.group === g.id; });
+      var mine = nominees.filter(function (m) { return m.group === g.id; });
       if (!mine.length) return;
       var coalitionLeader = (engine.PM_COALITION_DEFAULTS || {})[g.id];
-      if (coalitionLeader && elected.some(function (m) { return m.name === coalitionLeader; })) {
+      if (coalitionLeader && nominees.some(function (m) { return m.name === coalitionLeader; })) {
         votes[g.id] = coalitionLeader;
         return;
       }
@@ -2176,12 +2189,14 @@
       if (leader && mine.some(function (m) { return m.name === leader; })) {
         votes[g.id] = leader;
       } else {
-        mine.sort(function (a, b) {
-          var wa = (data.profiles[a.candidateId] || {}).houseWins || 0;
-          var wb = (data.profiles[b.candidateId] || {}).houseWins || 0;
+        var houseMine = mine.filter(function (m) { return m.house === "衆"; });
+        var pool = houseMine.length ? houseMine : mine;
+        pool.sort(function (a, b) {
+          var wa = (data.profiles[a.candidateId] || {}).houseWins || a.wins || 0;
+          var wb = (data.profiles[b.candidateId] || {}).houseWins || b.wins || 0;
           return wb - wa;
         });
-        votes[g.id] = mine[0].name;
+        votes[g.id] = pool[0].name;
       }
     });
     return votes;
@@ -2221,11 +2236,12 @@
   function pmContext() {
     var r = runSimulation();
     var elected = electedMembers(r);
-    var electedNames = {};
-    elected.forEach(function (m) { electedNames[m.name] = m; });
+    var nominees = nomineeMembers(r);
+    var nomineeNames = {};
+    nominees.forEach(function (m) { nomineeNames[m.name] = m; });
     var defaults = defaultPmVotes(r);
     GROUPS.forEach(function (g) {
-      if (!state.pmVotes[g.id] || !electedNames[state.pmVotes[g.id]]) {
+      if (!state.pmVotes[g.id] || !nomineeNames[state.pmVotes[g.id]]) {
         if (defaults[g.id]) state.pmVotes[g.id] = defaults[g.id];
         else delete state.pmVotes[g.id];
       }
@@ -2233,19 +2249,19 @@
     var houseTally = {}, sTally = senateTally();
     GROUPS.forEach(function (g) { houseTally[g.id] = r.tally[g.id].total; });
     var pm = engine.pmElection(houseTally, sTally, state.pmVotes, state.pmRunoffVotes);
-    return { result: r, elected: elected, houseTally: houseTally, senateTally: sTally, pm: pm };
+    return { result: r, elected: elected, nominees: nominees, houseTally: houseTally, senateTally: sTally, pm: pm };
   }
 
   function renderPm() {
     var ctx = pmContext();
-    var r = ctx.result, elected = ctx.elected;
+    var r = ctx.result, elected = ctx.elected, nominees = ctx.nominees;
     var houseTally = ctx.houseTally, sTally = ctx.senateTally, pm = ctx.pm;
 
     function totalsText(totals) {
       return Object.keys(totals).sort(function (a, b) { return totals[b] - totals[a]; })
         .map(function (n) { return esc(n) + " " + totals[n] + "票"; }).join("／") || "—";
     }
-    var html = "<p>政党ごとに投票先候補者を選択できます（当選議員から選択）。</p>" +
+    var html = "<p>政党ごとに投票先候補者を選択できます（衆院当選議員・参議院議員から選択）。</p>" +
       "<table><tr><th>政党</th><th class='num'>衆議院議席</th><th class='num'>参議院議席</th>" +
       "<th>投票先候補者</th>" +
       (pm.house.decisiveRound === 2 || pm.senate.decisiveRound === 2
@@ -2283,9 +2299,9 @@
     html += pmGraphHtml("衆議院 第1回投票", pm.house.breakdown1, 465, 233) +
       (pm.house.runoffBreakdown
         ? pmGraphHtml("衆議院 決選投票", pm.house.runoffBreakdown, 465, 233) : "") +
-      pmGraphHtml("参議院 第1回投票", pm.senate.breakdown1, 242, 122) +
+      pmGraphHtml("参議院 第1回投票", pm.senate.breakdown1, 247, 124) +
       (pm.senate.runoffBreakdown
-        ? pmGraphHtml("参議院 決選投票", pm.senate.runoffBreakdown, 242, 122) : "") +
+        ? pmGraphHtml("参議院 決選投票", pm.senate.runoffBreakdown, 247, 124) : "") +
       '<p class="meta">棒の色は投票した政党の色、縦線は過半数ラインです。</p>' +
       '<div class="toolbar"><button id="go-formation">組閣へ進む</button></div>';
     var wrap = document.getElementById("pm-vote");
@@ -2301,7 +2317,7 @@
         var gid = b.dataset.pickPmVote;
         openPicker({
           title: groupById[gid].name + " の投票先候補者を選択",
-          pool: elected,
+          pool: nominees,
           onSelect: function (chosen) {
             if (chosen) state.pmVotes[gid] = chosen.name;
             else delete state.pmVotes[gid];
@@ -2315,7 +2331,7 @@
         var gid = b.dataset.pickPmRunoff;
         openPicker({
           title: groupById[gid].name + " の決選投票先を選択",
-          pool: elected,
+          pool: nominees,
           onSelect: function (chosen) {
             if (chosen) state.pmRunoffVotes[gid] = chosen.name;
             else delete state.pmRunoffVotes[gid];
@@ -2348,6 +2364,13 @@
     memberPool.forEach(function (m) {
       if (m.house === "参" && eligible[m.group]) pool.push(m);
     });
+    // 勝者が参院議員で母体政党に含まれない場合も首相ポストに置けるよう加える
+    if (pm.winner && !pool.some(function (m) { return m.name === pm.winner; })) {
+      var winnerEntry = elected.concat(memberPool).filter(function (m) {
+        return m.name === pm.winner;
+      })[0];
+      if (winnerEntry) pool.push(winnerEntry);
+    }
     var poolNames = {};
     pool.forEach(function (m) { poolNames[m.name] = true; });
 

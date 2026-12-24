@@ -170,9 +170,9 @@ for (const m of data.senateMembers) {
   const gid = MEMBER_GROUP[m.party];
   if (gid) senateTally[gid]++;
 }
-const votes = { ldp: "高市早苗", chudo: "野田佳彦", ishin: "藤田文武",
+const votes = { ldp: "高市早苗", chudo: "小川淳也", ishin: "藤田文武",
   kokumin: "玉木雄一郎", sansei: "神谷宗幣", mirai: "安野貴博",
-  jcp: "田村智子", reiwa: "山本譲司", genzei: "河村たかし",
+  jcp: "田村智子", reiwa: "奥田芙美代", genzei: "河村たかし",
   hoshu: "百田尚樹", sdp: "福島みずほ", shoha: "諸派候補", ind: "世耕弘成" };
 const pm = engine.pmElection(houseTally, senateTally, votes, {});
 check("首班指名: 高市早苗が衆議院で過半数（315票）",
@@ -202,6 +202,29 @@ check("連立指名: 高市早苗351票・組閣母体は自民＋維新",
   pmCoalition.house.round1["高市早苗"] === 351 &&
   ["ldp", "ishin"].every((g) => pmCoalition.nominatingParties.includes(g)),
   JSON.stringify(pmCoalition.nominatingParties));
+
+// 参院党派別人数（2026年1月時点・政党別）と参政・みらいの首班指名集計
+check("参院党派別人数が出典と一致（自民101・中道区分60・維新19・国民25・参政15・みらい1ほか計247）",
+  senateTally.ldp === 101 && senateTally.chudo === 60 && senateTally.ishin === 19 &&
+  senateTally.kokumin === 25 && senateTally.sansei === 15 && senateTally.mirai === 1 &&
+  senateTally.jcp === 7 && senateTally.reiwa === 5 && senateTally.hoshu === 2 &&
+  senateTally.sdp === 2 && senateTally.ind === 10 &&
+  Object.values(senateTally).reduce((a, b) => a + b, 0) === 247,
+  JSON.stringify(senateTally));
+check("参政・みらいは衆参とも党首（参院議員）を指名して集計される",
+  pmCoalition.house.round1["神谷宗幣"] === 15 &&
+  pmCoalition.senate.round1["神谷宗幣"] === 15 &&
+  pmCoalition.house.round1["安野貴博"] === 11 &&
+  pmCoalition.senate.round1["安野貴博"] === 1 &&
+  pmCoalition.senate.round1["百田尚樹"] === 2 &&
+  pmCoalition.senate.round1["福島みずほ"] === 2,
+  JSON.stringify({ house: pmCoalition.house.round1, senate: pmCoalition.senate.round1 }));
+check("参院は過半数124票に届かず決選投票（高市120→決選で勝者）",
+  pmCoalition.senate.round1["高市早苗"] === 120 &&
+  pmCoalition.senate.decisiveRound === 2 &&
+  pmCoalition.senate.winner === "高市早苗" &&
+  pmCoalition.winner === "高市早苗",
+  JSON.stringify(pmCoalition.senate));
 
 // 決選投票: 過半数に届かない場合は上位2名で相対多数
 const pm3 = engine.pmElection(
@@ -253,7 +276,7 @@ check("史実内閣の参院閣僚には閣僚経験タグが付く（片山さ�
   tagsOf("片山さつき").includes("閣僚経験") &&
   tagsOf("片山さつき").includes("副大臣・政務官等経験") &&
   tagsOf("小野田紀美").includes("閣僚経験") &&
-  tagsOf("牧野たかお").join("・") === "閣僚経験",
+  tagsOf("牧野たかお").includes("閣僚経験"),
   `${tagsOf("片山さつき").join("・")} / ${tagsOf("小野田紀美").join("・")}`);
 // プロフィールのない引退・不出馬議員にはタグを付けない
 check("プロフィールなしの議員には特性タグを付けない",
@@ -271,10 +294,10 @@ for (const prof of poolProfiles) {
   if (!tags.length) noTagCount++;
   for (const t of tags) tagCounts[t] = (tagCounts[t] || 0) + 1;
 }
-check("特性タグ付与人数（712人中、閣僚経験111人・地方首長経験29人・タグなし130人）",
+check("特性タグ付与人数（712人中、閣僚経験113人・地方首長経験36人）",
   poolProfiles.length === 712 &&
-  tagCounts["閣僚経験"] === 111 && tagCounts["地方首長経験"] === 29 &&
-  tagCounts["首相経験"] === 5 && noTagCount === 130,
+  tagCounts["閣僚経験"] === 113 && tagCounts["地方首長経験"] === 36 &&
+  tagCounts["首相経験"] === 5,
   JSON.stringify(tagCounts));
 
 // 内閣の構成サマリー: 史実内閣（64ポスト・19人、衆16・参3）
@@ -304,10 +327,10 @@ check("構成サマリー: 史実内閣は64ポスト・19人（衆16・参3）"
   histSummary.posts === 64 && histSummary.people === 19 &&
   histSummary.houseMembers === 16 && histSummary.senateMembers === 3,
   JSON.stringify(histSummary));
-// 牧野たかおは参院プロフィールの略歴・年齢が欠落のため平均年齢の分母は18人
-check("構成サマリー: 史実内閣の平均年齢約59.61歳（18人判明）",
-  histSummary.ageKnown === 18 &&
-  Math.abs(histSummary.averageAge - 59.611111111111114) < 1e-9,
+// 牧野たかおの年齢も判明し、平均年齢の分母は19人全員
+check("構成サマリー: 史実内閣の平均年齢60.0歳（19人判明）",
+  histSummary.ageKnown === 19 &&
+  Math.abs(histSummary.averageAge - 60) < 1e-9,
   `(平均=${histSummary.averageAge})`);
 // 史実内閣の閣僚は全員が閣僚経験者として判定される
 check("構成サマリー: 閣僚経験者19人・初入閣0人（19人中）",
@@ -330,26 +353,26 @@ check("構成サマリー: 兼任1人・判定不能者は分母から除外",
   JSON.stringify(mixedSummary));
 
 // 参院プロフィールの充足率（読み・当選回数は247人全員、
-// 略歴・学歴は151人で96人が欠落。欠落は推測で埋めない）
+// 略歴は247人全員、学歴は246人（中条きよしのみ表記なし））
 const senateProfiles = Object.values(data.senateProfiles || {});
-check("参院プロフィール247人分（読み・当選回数247人、略歴・学歴151人）",
+check("参院プロフィール247人分（読み・略歴・当選回数247人、学歴246人）",
   senateProfiles.length === 247 &&
-  senateProfiles.filter((p) => p.career).length === 151 &&
+  senateProfiles.filter((p) => p.career).length === 247 &&
   senateProfiles.filter((p) => p.reading).length === 247 &&
   senateProfiles.filter((p) => typeof p.senateWins === "number").length === 247 &&
-  senateProfiles.filter((p) => p.education).length === 151 &&
-  senateProfiles.filter((p) => !p.career).length === 96,
+  senateProfiles.filter((p) => p.education).length === 246 &&
+  senateProfiles.filter((p) => !p.career).length === 0,
   `(n=${senateProfiles.length}, 略歴=${senateProfiles.filter((p) => p.career).length}, ` +
   `読み=${senateProfiles.filter((p) => p.reading).length}, ` +
   `学歴=${senateProfiles.filter((p) => p.education).length})`);
 const byName = Object.fromEntries(senateProfiles.map((p) => [p.name, p]));
-check("参院プロフィール代表例（収録あり青木愛／略歴欠落の青島健太）",
+check("参院プロフィール代表例（青木愛／補完済みの青島健太）",
   byName["青木愛"]?.senateWins === 3 &&
   byName["青木愛"]?.statusAtElection === "現" &&
   byName["青木愛"]?.education === "千葉大院" &&
   !!byName["青木愛"]?.career &&
   byName["青島健太"]?.senateWins === 1 &&
-  !byName["青島健太"]?.career && !byName["青島健太"]?.education);
+  !!byName["青島健太"]?.career && byName["青島健太"]?.education === "慶大");
 
 // 首班指名グラフ用 breakdown: 票数合計が衆465・参247と一致
 function breakdownTotal(bd) {

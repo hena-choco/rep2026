@@ -1156,7 +1156,7 @@
    * votes: {groupId: 投票先候補者名}（第1回投票）
    * runoffVotes: {groupId: 投票先候補者名}（決選投票。省略時は第1回と同じで、
    *   脱落候補へ投票した政党は棄権として扱う）
-   * 過半数は衆議院233・参議院122。過半数に届かなければ上位2名の決選投票で
+   * 過半数は衆議院233・参議院124（参院実数247人）。過半数に届かなければ上位2名の決選投票で
    * 相対多数により決める。両院で結果が異なれば憲法の規定により衆議院の議決が優先する。
    * 戻り値: {house: {round1, runoff, winner, decisiveRound},
    *          senate: 同様, winner, nominatingParties}
@@ -1213,7 +1213,7 @@
                winner: winner, decisiveRound: 2, finalists: ranked };
     }
     var house = runHouse(houseTally, 233);
-    var senate = runHouse(senateTally, 122);
+    var senate = runHouse(senateTally, 124);
     var winner = house.winner; // 衆議院の優越
     var decisiveVotes = {};
     Object.keys(houseTally || {}).forEach(function (g) {
