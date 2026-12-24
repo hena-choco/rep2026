@@ -1,0 +1,931 @@
+[
+ {
+  "id": "hokkaido",
+  "name": "北海道",
+  "seats": 8,
+  "totalVotes": 2463323,
+  "parties": {
+   "ldp": {
+    "partyName": "自由民主党",
+    "votes": 911742,
+    "share": 37.01,
+    "seats": 4
+   },
+   "chudo": {
+    "partyName": "中道改革連合",
+    "votes": 605889,
+    "share": 24.6,
+    "seats": 3
+   },
+   "ishin": {
+    "partyName": "日本維新の会",
+    "votes": 93967,
+    "share": 3.81,
+    "seats": 0
+   },
+   "kokumin": {
+    "partyName": "国民民主党",
+    "votes": 218850,
+    "share": 8.88,
+    "seats": 1
+   },
+   "sansei": {
+    "partyName": "参政党",
+    "votes": 163329,
+    "share": 6.63,
+    "seats": 0
+   },
+   "mirai": {
+    "partyName": "チームみらい",
+    "votes": 134613,
+    "share": 5.46,
+    "seats": 0
+   },
+   "jcp": {
+    "partyName": "日本共産党",
+    "votes": 134084,
+    "share": 5.44,
+    "seats": 0
+   },
+   "reiwa": {
+    "partyName": "れいわ新選組",
+    "votes": 76099,
+    "share": 3.09,
+    "seats": 0
+   },
+   "genzei": {
+    "partyName": "減税日本・ゆうこく連合",
+    "votes": 32878,
+    "share": 1.33,
+    "seats": 0
+   },
+   "hoshu": {
+    "partyName": "日本保守党",
+    "votes": 60119,
+    "share": 2.44,
+    "seats": 0
+   },
+   "sdp": {
+    "partyName": "社会民主党",
+    "votes": 31753,
+    "share": 1.29,
+    "seats": 0
+   }
+  },
+  "baseShares": {
+   "ldp": 37.01,
+   "chudo": 24.6,
+   "ishin": 3.81,
+   "kokumin": 8.88,
+   "sansei": 6.63,
+   "mirai": 5.46,
+   "jcp": 5.44,
+   "reiwa": 3.09,
+   "genzei": 1.33,
+   "hoshu": 2.44,
+   "sdp": 1.29
+  }
+ },
+ {
+  "id": "tohoku",
+  "name": "東北",
+  "seats": 12,
+  "totalVotes": 3917511,
+  "parties": {
+   "ldp": {
+    "partyName": "自由民主党",
+    "votes": 1612576,
+    "share": 41.16,
+    "seats": 6
+   },
+   "chudo": {
+    "partyName": "中道改革連合",
+    "votes": 828883,
+    "share": 21.16,
+    "seats": 3
+   },
+   "ishin": {
+    "partyName": "日本維新の会",
+    "votes": 165104,
+    "share": 4.21,
+    "seats": 0
+   },
+   "kokumin": {
+    "partyName": "国民民主党",
+    "votes": 389503,
+    "share": 9.94,
+    "seats": 1
+   },
+   "sansei": {
+    "partyName": "参政党",
+    "votes": 278410,
+    "share": 7.11,
+    "seats": 1
+   },
+   "mirai": {
+    "partyName": "チームみらい",
+    "votes": 234050,
+    "share": 5.97,
+    "seats": 1
+   },
+   "jcp": {
+    "partyName": "日本共産党",
+    "votes": 158466,
+    "share": 4.05,
+    "seats": 0
+   },
+   "reiwa": {
+    "partyName": "れいわ新選組",
+    "votes": 121631,
+    "share": 3.1,
+    "seats": 0
+   },
+   "hoshu": {
+    "partyName": "日本保守党",
+    "votes": 72889,
+    "share": 1.86,
+    "seats": 0
+   },
+   "sdp": {
+    "partyName": "社会民主党",
+    "votes": 55999,
+    "share": 1.43,
+    "seats": 0
+   }
+  },
+  "baseShares": {
+   "ldp": 41.16,
+   "chudo": 21.16,
+   "ishin": 4.21,
+   "kokumin": 9.94,
+   "sansei": 7.11,
+   "mirai": 5.97,
+   "jcp": 4.05,
+   "reiwa": 3.1,
+   "hoshu": 1.86,
+   "sdp": 1.43
+  }
+ },
+ {
+  "id": "north-kanto",
+  "name": "北関東",
+  "seats": 19,
+  "totalVotes": 6096091,
+  "parties": {
+   "ldp": {
+    "partyName": "自由民主党",
+    "votes": 2256845,
+    "share": 37.02,
+    "seats": 8
+   },
+   "chudo": {
+    "partyName": "中道改革連合",
+    "votes": 1174717,
+    "share": 19.27,
+    "seats": 4
+   },
+   "ishin": {
+    "partyName": "日本維新の会",
+    "votes": 326128,
+    "share": 5.35,
+    "seats": 1
+   },
+   "kokumin": {
+    "partyName": "国民民主党",
+    "votes": 626695,
+    "share": 10.28,
+    "seats": 2
+   },
+   "sansei": {
+    "partyName": "参政党",
+    "votes": 506071,
+    "share": 8.3,
+    "seats": 2
+   },
+   "mirai": {
+    "partyName": "チームみらい",
+    "votes": 467561,
+    "share": 7.67,
+    "seats": 1
+   },
+   "jcp": {
+    "partyName": "日本共産党",
+    "votes": 254497,
+    "share": 4.17,
+    "seats": 1
+   },
+   "reiwa": {
+    "partyName": "れいわ新選組",
+    "votes": 182261,
+    "share": 2.99,
+    "seats": 0
+   },
+   "genzei": {
+    "partyName": "減税日本・ゆうこく連合",
+    "votes": 73101,
+    "share": 1.2,
+    "seats": 0
+   },
+   "hoshu": {
+    "partyName": "日本保守党",
+    "votes": 150809,
+    "share": 2.47,
+    "seats": 0
+   },
+   "sdp": {
+    "partyName": "社会民主党",
+    "votes": 77406,
+    "share": 1.27,
+    "seats": 0
+   }
+  },
+  "baseShares": {
+   "ldp": 37.02,
+   "chudo": 19.27,
+   "ishin": 5.35,
+   "kokumin": 10.28,
+   "sansei": 8.3,
+   "mirai": 7.67,
+   "jcp": 4.17,
+   "reiwa": 2.99,
+   "genzei": 1.2,
+   "hoshu": 2.47,
+   "sdp": 1.27
+  }
+ },
+ {
+  "id": "south-kanto",
+  "name": "南関東",
+  "seats": 23,
+  "totalVotes": 7417463,
+  "parties": {
+   "ldp": {
+    "partyName": "自由民主党",
+    "votes": 2637938,
+    "share": 35.56,
+    "seats": 4
+   },
+   "chudo": {
+    "partyName": "中道改革連合",
+    "votes": 1424763,
+    "share": 19.21,
+    "seats": 7
+   },
+   "ishin": {
+    "partyName": "日本維新の会",
+    "votes": 463287,
+    "share": 6.25,
+    "seats": 2
+   },
+   "kokumin": {
+    "partyName": "国民民主党",
+    "votes": 788564,
+    "share": 10.63,
+    "seats": 3
+   },
+   "sansei": {
+    "partyName": "参政党",
+    "votes": 531288,
+    "share": 7.16,
+    "seats": 2
+   },
+   "mirai": {
+    "partyName": "チームみらい",
+    "votes": 682469,
+    "share": 9.2,
+    "seats": 3
+   },
+   "jcp": {
+    "partyName": "日本共産党",
+    "votes": 314224,
+    "share": 4.24,
+    "seats": 1
+   },
+   "reiwa": {
+    "partyName": "れいわ新選組",
+    "votes": 202655,
+    "share": 2.73,
+    "seats": 1
+   },
+   "genzei": {
+    "partyName": "減税日本・ゆうこく連合",
+    "votes": 95646,
+    "share": 1.29,
+    "seats": 0
+   },
+   "hoshu": {
+    "partyName": "日本保守党",
+    "votes": 184802,
+    "share": 2.49,
+    "seats": 0
+   },
+   "sdp": {
+    "partyName": "社会民主党",
+    "votes": 91827,
+    "share": 1.24,
+    "seats": 0
+   }
+  },
+  "baseShares": {
+   "ldp": 35.56,
+   "chudo": 19.21,
+   "ishin": 6.25,
+   "kokumin": 10.63,
+   "sansei": 7.16,
+   "mirai": 9.2,
+   "jcp": 4.24,
+   "reiwa": 2.73,
+   "genzei": 1.29,
+   "hoshu": 2.49,
+   "sdp": 1.24
+  }
+ },
+ {
+  "id": "tokyo",
+  "name": "東京",
+  "seats": 19,
+  "totalVotes": 6778416,
+  "parties": {
+   "ldp": {
+    "partyName": "自由民主党",
+    "votes": 2243625,
+    "share": 33.1,
+    "seats": 3
+   },
+   "chudo": {
+    "partyName": "中道改革連合",
+    "votes": 1119155,
+    "share": 16.51,
+    "seats": 5
+   },
+   "ishin": {
+    "partyName": "日本維新の会",
+    "votes": 384487,
+    "share": 5.67,
+    "seats": 1
+   },
+   "kokumin": {
+    "partyName": "国民民主党",
+    "votes": 746660,
+    "share": 11.02,
+    "seats": 3
+   },
+   "sansei": {
+    "partyName": "参政党",
+    "votes": 427028,
+    "share": 6.3,
+    "seats": 2
+   },
+   "mirai": {
+    "partyName": "チームみらい",
+    "votes": 887849,
+    "share": 13.1,
+    "seats": 4
+   },
+   "jcp": {
+    "partyName": "日本共産党",
+    "votes": 407146,
+    "share": 6.01,
+    "seats": 1
+   },
+   "reiwa": {
+    "partyName": "れいわ新選組",
+    "votes": 179614,
+    "share": 2.65,
+    "seats": 0
+   },
+   "genzei": {
+    "partyName": "減税日本・ゆうこく連合",
+    "votes": 89161,
+    "share": 1.32,
+    "seats": 0
+   },
+   "hoshu": {
+    "partyName": "日本保守党",
+    "votes": 209329,
+    "share": 3.09,
+    "seats": 0
+   },
+   "sdp": {
+    "partyName": "社会民主党",
+    "votes": 84362,
+    "share": 1.24,
+    "seats": 0
+   }
+  },
+  "baseShares": {
+   "ldp": 33.1,
+   "chudo": 16.51,
+   "ishin": 5.67,
+   "kokumin": 11.02,
+   "sansei": 6.3,
+   "mirai": 13.1,
+   "jcp": 6.01,
+   "reiwa": 2.65,
+   "genzei": 1.32,
+   "hoshu": 3.09,
+   "sdp": 1.24
+  }
+ },
+ {
+  "id": "hokuriku-shinetsu",
+  "name": "北陸信越",
+  "seats": 10,
+  "totalVotes": 3296868,
+  "parties": {
+   "ldp": {
+    "partyName": "自由民主党",
+    "votes": 1387716,
+    "share": 42.09,
+    "seats": 3
+   },
+   "chudo": {
+    "partyName": "中道改革連合",
+    "votes": 651331,
+    "share": 19.76,
+    "seats": 4
+   },
+   "ishin": {
+    "partyName": "日本維新の会",
+    "votes": 231686,
+    "share": 7.03,
+    "seats": 1
+   },
+   "kokumin": {
+    "partyName": "国民民主党",
+    "votes": 322739,
+    "share": 9.79,
+    "seats": 1
+   },
+   "sansei": {
+    "partyName": "参政党",
+    "votes": 285897,
+    "share": 8.67,
+    "seats": 1
+   },
+   "jcp": {
+    "partyName": "日本共産党",
+    "votes": 140311,
+    "share": 4.26,
+    "seats": 0
+   },
+   "reiwa": {
+    "partyName": "れいわ新選組",
+    "votes": 100497,
+    "share": 3.05,
+    "seats": 0
+   },
+   "genzei": {
+    "partyName": "減税日本・ゆうこく連合",
+    "votes": 40094,
+    "share": 1.22,
+    "seats": 0
+   },
+   "hoshu": {
+    "partyName": "日本保守党",
+    "votes": 73566,
+    "share": 2.23,
+    "seats": 0
+   },
+   "sdp": {
+    "partyName": "社会民主党",
+    "votes": 50017,
+    "share": 1.52,
+    "seats": 0
+   },
+   "anraku": {
+    "partyName": "安楽死制度を考える会",
+    "votes": 13014,
+    "share": 0.39,
+    "seats": 0
+   }
+  },
+  "baseShares": {
+   "ldp": 42.09,
+   "chudo": 19.76,
+   "ishin": 7.03,
+   "kokumin": 9.79,
+   "sansei": 8.67,
+   "jcp": 4.26,
+   "reiwa": 3.05,
+   "genzei": 1.22,
+   "hoshu": 2.23,
+   "sdp": 1.52,
+   "anraku": 0.39
+  }
+ },
+ {
+  "id": "tokai",
+  "name": "東海",
+  "seats": 21,
+  "totalVotes": 6979356,
+  "parties": {
+   "ldp": {
+    "partyName": "自由民主党",
+    "votes": 2628008,
+    "share": 37.65,
+    "seats": 10
+   },
+   "chudo": {
+    "partyName": "中道改革連合",
+    "votes": 1199580,
+    "share": 17.19,
+    "seats": 4
+   },
+   "ishin": {
+    "partyName": "日本維新の会",
+    "votes": 400964,
+    "share": 5.74,
+    "seats": 1
+   },
+   "kokumin": {
+    "partyName": "国民民主党",
+    "votes": 836102,
+    "share": 11.98,
+    "seats": 3
+   },
+   "sansei": {
+    "partyName": "参政党",
+    "votes": 527291,
+    "share": 7.56,
+    "seats": 2
+   },
+   "mirai": {
+    "partyName": "チームみらい",
+    "votes": 478316,
+    "share": 6.85,
+    "seats": 1
+   },
+   "jcp": {
+    "partyName": "日本共産党",
+    "votes": 241848,
+    "share": 3.47,
+    "seats": 0
+   },
+   "reiwa": {
+    "partyName": "れいわ新選組",
+    "votes": 218838,
+    "share": 3.14,
+    "seats": 0
+   },
+   "genzei": {
+    "partyName": "減税日本・ゆうこく連合",
+    "votes": 209174,
+    "share": 3.0,
+    "seats": 0
+   },
+   "hoshu": {
+    "partyName": "日本保守党",
+    "votes": 175506,
+    "share": 2.51,
+    "seats": 0
+   },
+   "sdp": {
+    "partyName": "社会民主党",
+    "votes": 63729,
+    "share": 0.91,
+    "seats": 0
+   }
+  },
+  "baseShares": {
+   "ldp": 37.65,
+   "chudo": 17.19,
+   "ishin": 5.74,
+   "kokumin": 11.98,
+   "sansei": 7.56,
+   "mirai": 6.85,
+   "jcp": 3.47,
+   "reiwa": 3.14,
+   "genzei": 3.0,
+   "hoshu": 2.51,
+   "sdp": 0.91
+  }
+ },
+ {
+  "id": "kinki",
+  "name": "近畿",
+  "seats": 28,
+  "totalVotes": 9347675,
+  "parties": {
+   "ldp": {
+    "partyName": "自由民主党",
+    "votes": 2842876,
+    "share": 30.41,
+    "seats": 10
+   },
+   "chudo": {
+    "partyName": "中道改革連合",
+    "votes": 1332752,
+    "share": 14.26,
+    "seats": 5
+   },
+   "ishin": {
+    "partyName": "日本維新の会",
+    "votes": 2168635,
+    "share": 23.2,
+    "seats": 8
+   },
+   "kokumin": {
+    "partyName": "国民民主党",
+    "votes": 651785,
+    "share": 6.97,
+    "seats": 2
+   },
+   "sansei": {
+    "partyName": "参政党",
+    "votes": 631179,
+    "share": 6.75,
+    "seats": 2
+   },
+   "mirai": {
+    "partyName": "チームみらい",
+    "votes": 553496,
+    "share": 5.92,
+    "seats": 0
+   },
+   "jcp": {
+    "partyName": "日本共産党",
+    "votes": 480188,
+    "share": 5.14,
+    "seats": 1
+   },
+   "reiwa": {
+    "partyName": "れいわ新選組",
+    "votes": 247048,
+    "share": 2.64,
+    "seats": 0
+   },
+   "genzei": {
+    "partyName": "減税日本・ゆうこく連合",
+    "votes": 105647,
+    "share": 1.13,
+    "seats": 0
+   },
+   "hoshu": {
+    "partyName": "日本保守党",
+    "votes": 259055,
+    "share": 2.77,
+    "seats": 0
+   },
+   "sdp": {
+    "partyName": "社会民主党",
+    "votes": 75014,
+    "share": 0.8,
+    "seats": 0
+   }
+  },
+  "baseShares": {
+   "ldp": 30.41,
+   "chudo": 14.26,
+   "ishin": 23.2,
+   "kokumin": 6.97,
+   "sansei": 6.75,
+   "mirai": 5.92,
+   "jcp": 5.14,
+   "reiwa": 2.64,
+   "genzei": 1.13,
+   "hoshu": 2.77,
+   "sdp": 0.8
+  }
+ },
+ {
+  "id": "chugoku",
+  "name": "中国",
+  "seats": 10,
+  "totalVotes": 3004801,
+  "parties": {
+   "ldp": {
+    "partyName": "自由民主党",
+    "votes": 1297078,
+    "share": 43.17,
+    "seats": 5
+   },
+   "chudo": {
+    "partyName": "中道改革連合",
+    "votes": 620211,
+    "share": 20.64,
+    "seats": 2
+   },
+   "ishin": {
+    "partyName": "日本維新の会",
+    "votes": 213428,
+    "share": 7.1,
+    "seats": 1
+   },
+   "kokumin": {
+    "partyName": "国民民主党",
+    "votes": 273263,
+    "share": 9.09,
+    "seats": 1
+   },
+   "sansei": {
+    "partyName": "参政党",
+    "votes": 252036,
+    "share": 8.39,
+    "seats": 1
+   },
+   "jcp": {
+    "partyName": "日本共産党",
+    "votes": 109968,
+    "share": 3.66,
+    "seats": 0
+   },
+   "reiwa": {
+    "partyName": "れいわ新選組",
+    "votes": 87272,
+    "share": 2.9,
+    "seats": 0
+   },
+   "genzei": {
+    "partyName": "減税日本・ゆうこく連合",
+    "votes": 40460,
+    "share": 1.35,
+    "seats": 0
+   },
+   "hoshu": {
+    "partyName": "日本保守党",
+    "votes": 73431,
+    "share": 2.44,
+    "seats": 0
+   },
+   "sdp": {
+    "partyName": "社会民主党",
+    "votes": 37654,
+    "share": 1.25,
+    "seats": 0
+   }
+  },
+  "baseShares": {
+   "ldp": 43.17,
+   "chudo": 20.64,
+   "ishin": 7.1,
+   "kokumin": 9.09,
+   "sansei": 8.39,
+   "jcp": 3.66,
+   "reiwa": 2.9,
+   "genzei": 1.35,
+   "hoshu": 2.44,
+   "sdp": 1.25
+  }
+ },
+ {
+  "id": "shikoku",
+  "name": "四国",
+  "seats": 6,
+  "totalVotes": 1644793,
+  "parties": {
+   "ldp": {
+    "partyName": "自由民主党",
+    "votes": 691402,
+    "share": 42.04,
+    "seats": 4
+   },
+   "chudo": {
+    "partyName": "中道改革連合",
+    "votes": 299777,
+    "share": 18.23,
+    "seats": 1
+   },
+   "ishin": {
+    "partyName": "日本維新の会",
+    "votes": 121217,
+    "share": 7.37,
+    "seats": 0
+   },
+   "kokumin": {
+    "partyName": "国民民主党",
+    "votes": 213661,
+    "share": 12.99,
+    "seats": 1
+   },
+   "sansei": {
+    "partyName": "参政党",
+    "votes": 138187,
+    "share": 8.4,
+    "seats": 0
+   },
+   "jcp": {
+    "partyName": "日本共産党",
+    "votes": 68324,
+    "share": 4.15,
+    "seats": 0
+   },
+   "reiwa": {
+    "partyName": "れいわ新選組",
+    "votes": 49267,
+    "share": 3.0,
+    "seats": 0
+   },
+   "hoshu": {
+    "partyName": "日本保守党",
+    "votes": 44284,
+    "share": 2.69,
+    "seats": 0
+   },
+   "sdp": {
+    "partyName": "社会民主党",
+    "votes": 18674,
+    "share": 1.14,
+    "seats": 0
+   }
+  },
+  "baseShares": {
+   "ldp": 42.04,
+   "chudo": 18.23,
+   "ishin": 7.37,
+   "kokumin": 12.99,
+   "sansei": 8.4,
+   "jcp": 4.15,
+   "reiwa": 3.0,
+   "hoshu": 2.69,
+   "sdp": 1.14
+  }
+ },
+ {
+  "id": "kyushu",
+  "name": "九州",
+  "seats": 20,
+  "totalVotes": 6313652,
+  "parties": {
+   "ldp": {
+    "partyName": "自由民主党",
+    "votes": 2516333,
+    "share": 39.86,
+    "seats": 10
+   },
+   "chudo": {
+    "partyName": "中道改革連合",
+    "votes": 1181743,
+    "share": 18.72,
+    "seats": 4
+   },
+   "ishin": {
+    "partyName": "日本維新の会",
+    "votes": 374428,
+    "share": 5.93,
+    "seats": 1
+   },
+   "kokumin": {
+    "partyName": "国民民主党",
+    "votes": 505129,
+    "share": 8.0,
+    "seats": 2
+   },
+   "sansei": {
+    "partyName": "参政党",
+    "votes": 519904,
+    "share": 8.23,
+    "seats": 2
+   },
+   "mirai": {
+    "partyName": "チームみらい",
+    "votes": 375395,
+    "share": 5.95,
+    "seats": 1
+   },
+   "jcp": {
+    "partyName": "日本共産党",
+    "votes": 210751,
+    "share": 3.34,
+    "seats": 0
+   },
+   "reiwa": {
+    "partyName": "れいわ新選組",
+    "votes": 207317,
+    "share": 3.28,
+    "seats": 0
+   },
+   "genzei": {
+    "partyName": "減税日本・ゆうこく連合",
+    "votes": 128713,
+    "share": 2.04,
+    "seats": 0
+   },
+   "hoshu": {
+    "partyName": "日本保守党",
+    "votes": 151773,
+    "share": 2.4,
+    "seats": 0
+   },
+   "sdp": {
+    "partyName": "社会民主党",
+    "votes": 142166,
+    "share": 2.25,
+    "seats": 0
+   }
+  },
+  "baseShares": {
+   "ldp": 39.86,
+   "chudo": 18.72,
+   "ishin": 5.93,
+   "kokumin": 8.0,
+   "sansei": 8.23,
+   "mirai": 5.95,
+   "jcp": 3.34,
+   "reiwa": 3.28,
+   "genzei": 2.04,
+   "hoshu": 2.4,
+   "sdp": 2.25
+  }
+ }
+]

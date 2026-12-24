@@ -1,0 +1,208 @@
+* { box-sizing: border-box; }
+body { font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif; margin: 0; background: #f4f6f7; color: #1c2833; }
+header { background: #1a5276; color: #fff; padding: 16px 20px 0; }
+header h1 { margin: 0; font-size: 24px; }
+.subtitle { margin: 4px 0 12px; opacity: .85; font-size: 13px; }
+nav#tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+nav#tabs button { border: none; background: rgba(255,255,255,.15); color: #fff; padding: 8px 16px; cursor: pointer; border-radius: 6px 6px 0 0; font-size: 14px; }
+nav#tabs button.active { background: #f4f6f7; color: #1a5276; font-weight: bold; }
+main { max-width: 1100px; margin: 0 auto; padding: 20px; }
+.screen { display: none; }
+.screen.active { display: block; }
+.hidden { display: none !important; }
+button { cursor: pointer; }
+
+.slider-row { display: grid; grid-template-columns: 130px 1fr 170px; align-items: center; gap: 12px; background: #fff; padding: 8px 14px; margin-bottom: 6px; border-radius: 6px; }
+.slider-row .name { font-weight: bold; }
+.slider-row .val { font-variant-numeric: tabular-nums; font-size: 13px; }
+input[type=range] { width: 100%; }
+
+.toolbar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; }
+.toolbar input[type=search] { padding: 6px 10px; min-width: 240px; }
+#swap-banner { background: #eaf2f8; border: 1px solid #1a5276; padding: 10px 14px; border-radius: 6px; margin-bottom: 12px; }
+
+.district { background: #fff; border-radius: 6px; padding: 10px 14px; margin-bottom: 8px; }
+.district h4 { margin: 0 0 6px; font-size: 15px; }
+.cand-row { display: flex; gap: 8px; align-items: center; padding: 3px 0; font-size: 14px; flex-wrap: wrap; }
+.cand-row.withdrawn { opacity: .4; text-decoration: line-through; }
+.cand-name { background: none; border: none; font-size: 14px; font-weight: bold; color: #1a5276; padding: 0; }
+.party-tag { border-radius: 3px; padding: 1px 7px; font-size: 12px; }
+.cand-row .meta { color: #616a6b; font-size: 12px; }
+.cand-row .ops { margin-left: auto; display: flex; gap: 4px; }
+.cand-row.pr-tie { background: #eaf2f8; border-left: 3px solid #1a5276; padding-left: 6px; }
+.pr-tie-badge { background: #1a5276; color: #fff; border-radius: 3px;
+  padding: 1px 7px; font-size: 12px; font-weight: bold; white-space: nowrap; }
+.concurrent-badge { background: #1a5276; color: #fff; border-radius: 3px;
+  padding: 1px 7px; font-size: 12px; font-weight: bold; white-space: nowrap; }
+.cand-row .ops button { font-size: 12px; padding: 2px 8px; }
+
+table { border-collapse: collapse; background: #fff; width: 100%; margin-bottom: 16px; }
+th, td { border: 1px solid #d5dbdb; padding: 6px 10px; text-align: left; font-size: 14px; }
+th { background: #eaeded; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.seat-bar { height: 14px; border-radius: 3px; min-width: 2px; }
+
+#profile-modal { position: fixed; inset: 0; background: rgba(0,0,0,.5); display: flex; align-items: center; justify-content: center; z-index: 10; }
+#profile-card { background: #fff; border-radius: 10px; padding: 20px 24px; max-width: 520px; width: 92%; max-height: 86vh; overflow: auto; position: relative; }
+#profile-close { position: absolute; top: 8px; right: 12px; background: none; border: none; font-size: 22px; }
+#profile-body h3 { margin-top: 0; }
+#profile-body dt { font-weight: bold; margin-top: 8px; }
+#profile-body dd { margin: 2px 0 0; }
+
+.coalition-row { display: flex; gap: 8px; align-items: center; background: #fff; padding: 6px 12px; margin-bottom: 4px; border-radius: 6px; }
+select.cabinet-select { min-width: 220px; padding: 4px; }
+
+/* 開票速報 */
+.counting-controls { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; }
+.counting-controls button, .counting-controls select { padding: 6px 12px; font-size: 14px; }
+#counting-clock { font-size: 28px; font-weight: bold; font-variant-numeric: tabular-nums; color: #1a5276; }
+#counting-progress { font-size: 13px; color: #616a6b; }
+#ticker { display: flex; align-items: stretch; background: #1c2833; color: #fff; border-radius: 6px; overflow: hidden; margin-bottom: 16px; min-height: 42px; }
+#ticker-label { background: #c0392b; font-weight: bold; padding: 10px 14px; white-space: nowrap; }
+#ticker-text { padding: 10px 14px; font-size: 16px; font-weight: bold; }
+#ticker-text.flash { animation: ticker-flash 0.8s ease-out; }
+@keyframes ticker-flash { from { background: #1a5276; } to { background: transparent; } }
+.counting-layout { display: grid; grid-template-columns: 1fr 340px; gap: 20px; align-items: start; }
+@media (max-width: 860px) { .counting-layout { grid-template-columns: 1fr; } }
+#counting-map { background: #fff; border-radius: 8px; padding: 10px 12px; }
+.pref-row { display: grid; grid-template-columns: 118px 1fr; gap: 10px; align-items: start;
+  padding: 5px 0; border-bottom: 1px solid #eaeded; }
+.pref-row:last-child { border-bottom: none; }
+.pref-head { font-weight: bold; font-size: 13px; padding-top: 4px; white-space: nowrap; }
+.pref-count { display: block; font-weight: normal; font-size: 11px; color: #616a6b; }
+.pref-cells { display: flex; flex-wrap: wrap; gap: 4px; }
+.district-cell { width: 64px; min-height: 40px; border: 1px solid #bdc3c7; border-radius: 5px;
+  background: #eceff1; color: #616a6b; cursor: pointer; padding: 2px 3px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.district-cell .cell-num { font-size: 13px; font-weight: bold; line-height: 1.1; }
+.district-cell .cell-name { font-size: 10px; line-height: 1.15; word-break: break-all; }
+.district-cell.uncalled { background: #eceff1; }
+.district-cell.just-called { outline: 3px solid #1a5276; outline-offset: 1px; }
+#counting-legend { display: flex; flex-wrap: wrap; gap: 6px 12px; margin-top: 8px; font-size: 12px; }
+#counting-legend .swatch { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
+#counting-legend .uncalled-swatch { background: #eceff1; border: 1px solid #bdc3c7; }
+.minister-input { min-width: 200px; padding: 5px 8px; font-size: 14px; }
+#counting-board table { margin-bottom: 8px; }
+#counting-recent, #ticker-log { list-style: none; margin: 0 0 16px; padding: 0; font-size: 13px; }
+#counting-recent li, #ticker-log li { background: #fff; border-radius: 4px; padding: 5px 9px; margin-bottom: 4px; }
+#ticker-log { max-height: 320px; overflow: auto; }
+#ticker-log .time { color: #c0392b; font-weight: bold; margin-right: 6px; font-variant-numeric: tabular-nums; }
+#counting-to-results { padding: 10px 18px; font-size: 15px; font-weight: bold; }
+
+/* 出馬／不出馬・名簿有効／無効スイッチ */
+.switch { display: inline-flex; align-items: center; gap: 4px; cursor: pointer; white-space: nowrap; }
+.switch input[type=checkbox] { appearance: none; width: 36px; height: 20px; border-radius: 10px;
+  background: #bdc3c7; position: relative; cursor: pointer; transition: background .15s; flex: none; }
+.switch input[type=checkbox]:checked { background: #1e8449; }
+.switch input[type=checkbox]::after { content: ""; position: absolute; top: 2px; left: 2px;
+  width: 16px; height: 16px; border-radius: 50%; background: #fff; transition: left .15s; }
+.switch input[type=checkbox]:checked::after { left: 18px; }
+.switch .switch-label { font-size: 12px; font-weight: bold; min-width: 3em; }
+.cand-row select { font-size: 12px; padding: 2px; }
+.cand-row input[type=number] { padding: 2px 4px; }
+#new-candidate-box { background: #fff; border-radius: 6px; padding: 10px 14px; margin-bottom: 12px; }
+#new-candidate-box summary { cursor: pointer; font-weight: bold; }
+#new-candidate-box .toolbar { margin-top: 10px; }
+#new-candidate-box input[type=text] { padding: 6px 10px; }
+.file-label { background: #eaeded; border: 1px solid #bdc3c7; border-radius: 4px;
+  padding: 5px 10px; cursor: pointer; font-size: 13px; }
+.file-label input[type=file] { display: none; }
+.meta { color: #616a6b; font-size: 12px; }
+
+/* 議員ピッカー */
+#picker-modal { position: fixed; inset: 0; background: rgba(0,0,0,.5); display: flex;
+  align-items: center; justify-content: center; z-index: 20; }
+#picker-card { background: #fff; border-radius: 10px; padding: 18px 20px;
+  max-width: 920px; width: 96%; max-height: 90vh; overflow: auto; position: relative; }
+#picker-card h3 { margin-top: 0; }
+#picker-close { position: absolute; top: 8px; right: 12px; background: none;
+  border: none; font-size: 22px; }
+#picker-filters input[type=search] { min-width: 150px; }
+#picker-list { max-height: 52vh; overflow: auto; margin-bottom: 12px; }
+#picker-list table { margin-bottom: 0; }
+#picker-list td, #picker-list th { font-size: 13px; padding: 4px 8px; }
+
+/* 比例ブロック表示 */
+.pr-cell { width: 72px; }
+.pr-cell.vacant { background: #f2f3f4; color: #aab7b8; }
+.pr-block-detail { margin-top: 4px; }
+
+/* 首班指名グラフ */
+.pm-graph { background: #fff; border-radius: 6px; padding: 10px 14px; margin-bottom: 12px; }
+.pm-graph-row { display: grid; grid-template-columns: 110px 1fr 64px; gap: 10px;
+  align-items: center; padding: 3px 0; }
+.pm-graph-name { font-weight: bold; font-size: 14px; text-align: right; }
+.pm-graph-bar { position: relative; display: flex; height: 22px; background: #eceff1;
+  border-radius: 3px; overflow: visible; }
+.pm-graph-seg { display: flex; align-items: center; justify-content: center;
+  font-size: 11px; font-weight: bold; min-width: 0; overflow: hidden; white-space: nowrap; }
+.pm-graph-seg:first-child { border-radius: 3px 0 0 3px; }
+.pm-majority-line { position: absolute; top: -3px; bottom: -3px; width: 2px;
+  background: #1c2833; }
+.pm-graph-total { font-variant-numeric: tabular-nums; font-size: 13px; }
+
+/* 特性タグ・内閣の構成サマリー（強調色はヘッダー紺に統一） */
+.trait-tag { display: inline-block; border: 1px solid #1a5276; color: #1a5276;
+  background: #eaf2f8; border-radius: 3px; padding: 0 5px; font-size: 11px;
+  margin: 1px 0; white-space: nowrap; }
+.cabinet-summary { background: #fff; border-left: 3px solid #1a5276;
+  padding: 10px 14px; margin-bottom: 12px; }
+.cabinet-summary h3 { margin: 0 0 6px; font-size: 15px; }
+.cabinet-summary p { margin: 4px 0; }
+
+/* 票の配分（候補者調整）・固定票・思想座標（支持率・政策）。強調色はヘッダー紺に統一 */
+.transfer-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap;
+  background: #eaf2f8; border-left: 3px solid #1a5276; border-radius: 0 4px 4px 0;
+  padding: 6px 10px; margin: 2px 0 6px 46px; font-size: 13px; }
+.transfer-row .transfer-label, .transfer-row .transfer-rate-label {
+  font-weight: bold; color: #1a5276; white-space: nowrap; }
+.transfer-row select { padding: 3px; max-width: 260px; }
+.transfer-row input[type=range] { width: 160px; }
+.transfer-row .val { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.distribution-box { background: #eaf2f8; border-left: 3px solid #1a5276;
+  border-radius: 0 4px 4px 0; padding: 6px 10px; margin: 2px 0 6px 46px;
+  font-size: 13px; }
+.distribution-head { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.distribution-label { font-weight: bold; color: #1a5276; white-space: nowrap; }
+.distribution-head .val { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.distribution-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap;
+  padding: 2px 0 2px 12px; }
+.distribution-name { min-width: 190px; }
+.distribution-row input[type=range] { width: 160px; }
+.distribution-row .val { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.slider-row .val { line-height: 1.35; }
+.ideology-party { background: #fff; border-radius: 6px; padding: 10px 14px;
+  margin-bottom: 8px; }
+.ideology-party-name { font-weight: bold; margin-bottom: 6px; }
+.ideology-row { display: grid;
+  grid-template-columns: 110px 120px 1fr 120px 44px;
+  align-items: center; gap: 10px; padding: 2px 0; font-size: 13px; }
+.ideology-axis { font-weight: bold; }
+.ideology-pole { color: #616a6b; font-size: 12px; }
+.ideology-row .val { font-variant-numeric: tabular-nums; text-align: right; }
+@media (max-width: 860px) {
+  .ideology-row { grid-template-columns: 110px 1fr 44px; }
+  .ideology-pole { display: none; }
+  .transfer-row, .distribution-box { margin-left: 0; }
+  .distribution-name { min-width: 0; }
+}
+
+/* 開票画面内の速報／結果切替・首班指名画面の2段構成（強調色はヘッダー紺に統一） */
+.subview-tabs { display: flex; gap: 4px; margin-bottom: 14px; }
+.subview-tabs button { border: 1px solid #1a5276; background: #fff; color: #1a5276;
+  padding: 6px 22px; cursor: pointer; border-radius: 6px; font-size: 14px; }
+.subview-tabs button.active { background: #1a5276; color: #fff; font-weight: bold; }
+.pm-stage { margin-bottom: 28px; }
+.pm-stage + .pm-stage { border-top: 2px solid #1a5276; padding-top: 6px; }
+
+/* 画面説明（冒頭2〜3行＋箇条書き。強調色はヘッダー紺に統一） */
+.screen > p, .pm-stage > p { line-height: 1.6; }
+.screen-guide { margin: 8px 0 14px; padding-left: 1.4em; line-height: 1.6; }
+.screen-guide li { margin: 2px 0; }
+.screen-guide li::marker { color: #1a5276; }
+.section-note { margin: 4px 0; line-height: 1.6; }
+
+/* 組閣の初期配置の根拠表示（強調色はヘッダー紺に統一） */
+.formation-source { display: inline-block; border: 1px solid #1a5276; color: #1a5276;
+  background: #eaf2f8; border-radius: 3px; padding: 0 5px; font-size: 11px;
+  white-space: nowrap; }
